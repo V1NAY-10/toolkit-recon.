@@ -1,0 +1,3211 @@
+[
+ {
+  "id": 1,
+  "name": "Salesforce",
+  "category": "CRM & Sales",
+  "one_liner": "Enterprise CRM: accounts, leads, opportunities, custom objects.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free Developer Edition org; Connected App gives OAuth client.",
+  "api": "REST+GraphQL",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_rest.htm",
+  "evidence": [
+   "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_rest.htm"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 95,
+  "slug": "salesforce"
+ },
+ {
+  "id": 2,
+  "name": "HubSpot",
+  "category": "CRM & Sales",
+  "one_liner": "Inbound CRM + marketing, sales and service hubs.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free developer account; private-app tokens for single portals.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.hubspot.com/docs/api/overview",
+  "evidence": [
+   "https://developers.hubspot.com/docs/api/overview"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 100,
+  "slug": "hubspot"
+ },
+ {
+  "id": 3,
+  "name": "Pipedrive",
+  "category": "CRM & Sales",
+  "one_liner": "Pipeline-centric sales CRM for SMBs.",
+  "auth": [
+   "OAuth2",
+   "API key"
+  ],
+  "access": "free",
+  "access_note": "Free developer sandbox account via Developer Hub.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.pipedrive.com/docs/api/v1",
+  "evidence": [
+   "https://developers.pipedrive.com/docs/api/v1"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 93,
+  "slug": "pipedrive"
+ },
+ {
+  "id": 4,
+  "name": "Attio",
+  "category": "CRM & Sales",
+  "one_liner": "Data-model-first CRM for modern GTM teams.",
+  "auth": [
+   "OAuth2",
+   "API key"
+  ],
+  "access": "free",
+  "access_note": "Free plan; access tokens created in workspace settings.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.attio.com/rest-api/overview",
+  "evidence": [
+   "https://docs.attio.com/rest-api/overview"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 93,
+  "slug": "attio"
+ },
+ {
+  "id": 5,
+  "name": "Twenty",
+  "category": "CRM & Sales",
+  "one_liner": "Open-source CRM (self-host or cloud).",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "oss",
+  "access_note": "Self-host free; API keys created in settings.",
+  "api": "REST+GraphQL",
+  "breadth": "medium",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "Per-instance base URL when self-hosted",
+  "docs_url": "https://twenty.com/developers",
+  "evidence": [
+   "https://twenty.com/developers"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key"
+    ],
+    "to": [
+     "API key",
+     "OAuth2"
+    ],
+    "source": "verifier",
+    "reason": "Developer docs section 'OAuth' for apps"
+   }
+  ],
+  "gold": false,
+  "score": 81,
+  "slug": "twenty"
+ },
+ {
+  "id": 6,
+  "name": "Podio",
+  "category": "CRM & Sales",
+  "one_liner": "Customizable work-management / lightweight CRM apps (Citrix/Progress).",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Any user can generate an API client id/secret.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "none",
+  "verdict": "build_now",
+  "blocker": "Legacy platform, slow API evolution",
+  "docs_url": "https://developers.podio.com/doc",
+  "evidence": [
+   "https://developers.podio.com/doc"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 73,
+  "slug": "podio"
+ },
+ {
+  "id": 7,
+  "name": "Zoho CRM",
+  "category": "CRM & Sales",
+  "one_liner": "Full CRM suite within the Zoho ecosystem.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free edition + self-client OAuth in API console.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "Data-centre specific domains (.com/.eu/.in)",
+  "docs_url": "https://www.zoho.com/crm/developer/docs/api/v8/",
+  "evidence": [
+   "https://www.zoho.com/crm/developer/docs/api/v8/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 95,
+  "slug": "zoho"
+ },
+ {
+  "id": 8,
+  "name": "Close",
+  "category": "CRM & Sales",
+  "one_liner": "Sales CRM with built-in calling and email.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "14-day trial; API key via Basic auth.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.close.com/",
+  "evidence": [
+   "https://developer.close.com/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 90,
+  "slug": "close"
+ },
+ {
+  "id": 9,
+  "name": "Copper",
+  "category": "CRM & Sales",
+  "one_liner": "Google-Workspace-native CRM.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "Trial; API key + user email headers.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "none",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.copper.com/",
+  "evidence": [
+   "https://developer.copper.com/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key"
+    ],
+    "to": [
+     "API key",
+     "OAuth2"
+    ],
+    "source": "verifier",
+    "reason": "Docs: 'Authentication > OAuth2.0 Overview'"
+   },
+   {
+    "field": "blocker",
+    "from": "OAuth only for approved partners",
+    "to": "",
+    "source": "verifier",
+    "reason": "OAuth2.0 now publicly documented"
+   },
+   {
+    "field": "verdict",
+    "from": "build_caveat",
+    "to": "build_now",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": false,
+  "score": 68,
+  "slug": "copper"
+ },
+ {
+  "id": 10,
+  "name": "DealCloud",
+  "category": "CRM & Sales",
+  "one_liner": "Intapp CRM/deal management for private capital & advisory firms.",
+  "auth": [
+   "OAuth2",
+   "API key"
+  ],
+  "access": "gated",
+  "access_note": "Enterprise customers only; client credentials issued per tenant.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "outreach",
+  "blocker": "Customer tenant; admin must enable API; MCP needs 'DealCloud with Celeste' licence",
+  "docs_url": "https://api.docs.dealcloud.com/",
+  "evidence": [
+   "https://api.docs.dealcloud.com/mcp/getting-started",
+   "https://api.docs.dealcloud.com/docs/apikeys",
+   "https://api.docs.dealcloud.com/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Docs nav lists 'MCP Getting Started / Custom MCP Servers'"
+   },
+   {
+    "field": "auth",
+    "from": [
+     "OAuth2"
+    ],
+    "to": [
+     "OAuth2",
+     "API key"
+    ],
+    "source": "gold",
+    "reason": "Per-user API key + OAuth2 client-credentials bearer token"
+   },
+   {
+    "field": "blocker",
+    "from": "Need a customer tenant / Intapp partnership",
+    "to": "Customer tenant; admin must enable API; MCP needs 'DealCloud with Celeste' licence",
+    "source": "gold",
+    "reason": "'contact your organization's admin or DealCloud CSM'"
+   }
+  ],
+  "gold": true,
+  "score": 53,
+  "slug": "dealcloud"
+ },
+ {
+  "id": 11,
+  "name": "Zendesk",
+  "category": "Support & Helpdesk",
+  "one_liner": "Ticketing, help center and omnichannel support.",
+  "auth": [
+   "OAuth2",
+   "API key",
+   "Basic"
+  ],
+  "access": "trial",
+  "access_note": "Free trial; API token (email/token Basic).",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.zendesk.com/api-reference/",
+  "evidence": [
+   "https://developer.zendesk.com/api-reference/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 83,
+  "slug": "zendesk"
+ },
+ {
+  "id": 12,
+  "name": "Intercom",
+  "category": "Support & Helpdesk",
+  "one_liner": "AI-first customer messaging and support platform.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free development workspace via Developer Hub.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.intercom.com/docs",
+  "evidence": [
+   "https://developers.intercom.com/docs"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "intercom"
+ },
+ {
+  "id": 13,
+  "name": "Freshdesk",
+  "category": "Support & Helpdesk",
+  "one_liner": "Freshworks helpdesk / ticketing.",
+  "auth": [
+   "API key",
+   "Basic",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; API key in profile, sent as Basic.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.freshdesk.com/api/",
+  "evidence": [
+   "https://developers.freshdesk.com/api/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key",
+     "Basic"
+    ],
+    "to": [
+     "API key",
+     "Basic",
+     "OAuth2"
+    ],
+    "source": "verifier",
+    "reason": "Endpoints list 'OAuth 2.0 Scope freshdesk.tickets.create'"
+   }
+  ],
+  "gold": false,
+  "score": 93,
+  "slug": "freshdesk"
+ },
+ {
+  "id": 14,
+  "name": "Front",
+  "category": "Support & Helpdesk",
+  "one_liner": "Shared inbox / customer-operations platform.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free developer environment on request form.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://dev.frontapp.com/docs/welcome",
+  "evidence": [
+   "https://dev.frontapp.com/docs/mcp-server",
+   "https://dev.frontapp.com/docs/welcome"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "community",
+    "to": "official",
+    "source": "gold",
+    "reason": "'Front's MCP server (mcp.frontapp.com/mcp) lets AI agents act on Front conversation data'"
+   }
+  ],
+  "gold": true,
+  "score": 100,
+  "slug": "front"
+ },
+ {
+  "id": 15,
+  "name": "Pylon",
+  "category": "Support & Helpdesk",
+  "one_liner": "B2B support platform across Slack/Teams/email.",
+  "auth": [
+   "Token"
+  ],
+  "access": "paid",
+  "access_note": "API tokens by admins on paid plans; no free tier.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Paid plan required for credentials",
+  "docs_url": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+  "evidence": [
+   "https://docs.usepylon.com/",
+   "https://docs.usepylon.com/pylon-docs/developer/api/api-reference"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Docs nav lists 'Pylon MCP'"
+   }
+  ],
+  "gold": false,
+  "score": 68,
+  "slug": "pylon"
+ },
+ {
+  "id": 16,
+  "name": "LiveAgent",
+  "category": "Support & Helpdesk",
+  "one_liner": "Helpdesk with live chat and call center.",
+  "auth": [
+   "API key"
+  ],
+  "access": "trial",
+  "access_note": "Free trial; API key in settings.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://www.liveagent.com/features/mcp-server/",
+  "evidence": [
+   "https://www.liveagent.com/features/mcp-server/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Pricing tier includes 'MCP server: connect your own AI tools'"
+   },
+   {
+    "field": "docs_url",
+    "from": "https://www.liveagent.com/api/",
+    "to": "https://www.liveagent.com/features/mcp-server/",
+    "source": "verifier",
+    "reason": "Original docs URL returned 404"
+   }
+  ],
+  "gold": false,
+  "score": 83,
+  "slug": "liveagent"
+ },
+ {
+  "id": 17,
+  "name": "Plain",
+  "category": "Support & Helpdesk",
+  "one_liner": "API-first B2B support tool.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "Machine-user API keys; trial workspace.",
+  "api": "GraphQL",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://www.plain.com/docs/api-reference/graphql",
+  "evidence": [
+   "https://www.plain.com/docs/graphql/authentication",
+   "https://www.plain.com/docs/api-reference/graphql"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key"
+    ],
+    "to": [
+     "API key",
+     "OAuth2"
+    ],
+    "source": "verifier",
+    "reason": "GraphQL docs: 'Authentication / OAuth'"
+   }
+  ],
+  "gold": true,
+  "score": 90,
+  "slug": "plain"
+ },
+ {
+  "id": 18,
+  "name": "Help Scout",
+  "category": "Support & Helpdesk",
+  "one_liner": "Shared inbox + docs + chat for support teams.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "Trial; OAuth client-credentials for own account.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.helpscout.com/mailbox-api/",
+  "evidence": [
+   "https://developer.helpscout.com/mailbox-api/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 78,
+  "slug": "help_scout"
+ },
+ {
+  "id": 19,
+  "name": "Gorgias",
+  "category": "Support & Helpdesk",
+  "one_liner": "Ecommerce-focused helpdesk (Shopify-native).",
+  "auth": [
+   "API key",
+   "Basic",
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "Trial; API key Basic, OAuth for public apps.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "none",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.gorgias.com/reference/introduction",
+  "evidence": [
+   "https://developers.gorgias.com/reference/introduction"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 75,
+  "slug": "gorgias"
+ },
+ {
+  "id": 20,
+  "name": "Gladly",
+  "category": "Support & Helpdesk",
+  "one_liner": "People-centered enterprise customer service platform.",
+  "auth": [
+   "Basic",
+   "Token"
+  ],
+  "access": "gated",
+  "access_note": "Enterprise only; contact sales; API user tokens.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "none",
+  "verdict": "outreach",
+  "blocker": "No self-serve signup",
+  "docs_url": "https://developer.gladly.com/rest/",
+  "evidence": [
+   "https://developer.gladly.com/rest/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": false,
+  "score": 38,
+  "slug": "gladly"
+ },
+ {
+  "id": 21,
+  "name": "Slack",
+  "category": "Communications",
+  "one_liner": "Team messaging and workflow platform.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free workspace + app creation.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://api.slack.com/methods",
+  "evidence": [
+   "https://api.slack.com/methods"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 95,
+  "slug": "slack"
+ },
+ {
+  "id": 22,
+  "name": "Twilio",
+  "category": "Communications",
+  "one_liner": "Programmable SMS, voice, video and email APIs.",
+  "auth": [
+   "API key",
+   "Basic",
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "Free trial credit; Account SID + Auth Token.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://www.twilio.com/docs/usage/api",
+  "evidence": [
+   "https://www.twilio.com/docs/usage/api"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key",
+     "Basic"
+    ],
+    "to": [
+     "API key",
+     "Basic",
+     "OAuth2"
+    ],
+    "source": "verifier",
+    "reason": "'Authenticate with OAuth 2.0, Basic, or Digest'"
+   }
+  ],
+  "gold": false,
+  "score": 90,
+  "slug": "twilio"
+ },
+ {
+  "id": 23,
+  "name": "Zoho Cliq",
+  "category": "Communications",
+  "one_liner": "Zoho's team chat.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; OAuth via Zoho API console.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://www.zoho.com/cliq/help/restapi/v2/",
+  "evidence": [
+   "https://www.zoho.com/cliq/help/restapi/v2/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 88,
+  "slug": "zoho_cliq"
+ },
+ {
+  "id": 24,
+  "name": "Lark (Larksuite)",
+  "category": "Communications",
+  "one_liner": "ByteDance's suite: chat, docs, base, calendar.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Self-built app; app_id/secret -> tenant_access_token.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://open.larksuite.com/document/home/index",
+  "evidence": [
+   "https://open.larksuite.com/document/home/index"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "lark"
+ },
+ {
+  "id": 25,
+  "name": "Pumble",
+  "category": "Communications",
+  "one_liner": "Slack-like team chat by CAKE.com.",
+  "auth": [
+   "API key"
+  ],
+  "access": "free",
+  "access_note": "API key via the Pumble API add-on.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "Narrow API surface",
+  "docs_url": "https://pumble.com/help/integrations/add-pumble-apps/api-keys-integration/",
+  "evidence": [
+   "https://pumble.com/llms.txt",
+   "https://pumble.com/help/integrations/add-pumble-apps/api-keys-integration/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "llms.txt: 'Pumble has an MCP server at https://mcp.pumble.com/mcp'"
+   }
+  ],
+  "gold": false,
+  "score": 85,
+  "slug": "pumble"
+ },
+ {
+  "id": 26,
+  "name": "Discord",
+  "category": "Communications",
+  "one_liner": "Community chat with bots and voice.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free bot token in Developer Portal.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "Bot must be invited per server",
+  "docs_url": "https://discord.com/developers/docs/intro",
+  "evidence": [
+   "https://discord.com/developers/docs/intro"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 93,
+  "slug": "discord"
+ },
+ {
+  "id": 27,
+  "name": "Telegram",
+  "category": "Communications",
+  "one_liner": "Messaging app with Bot API.",
+  "auth": [
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Bot token from @BotFather instantly.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://core.telegram.org/bots/api",
+  "evidence": [
+   "https://core.telegram.org/bots/api"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 86,
+  "slug": "telegram"
+ },
+ {
+  "id": 28,
+  "name": "WhatsApp Business",
+  "category": "Communications",
+  "one_liner": "Meta's business messaging Cloud API.",
+  "auth": [
+   "Token"
+  ],
+  "access": "approval",
+  "access_note": "Test number free; production needs business verification + template approval.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "community",
+  "verdict": "build_caveat",
+  "blocker": "Meta business verification & message templates",
+  "docs_url": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+  "evidence": [
+   "https://developers.facebook.com/documentation/business-messaging/whatsapp/access-tokens",
+   "https://developers.facebook.com/docs/whatsapp/cloud-api"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "OAuth2",
+     "Token"
+    ],
+    "to": [
+     "Token"
+    ],
+    "source": "gold",
+    "reason": "System-user/user access tokens sent as Bearer"
+   }
+  ],
+  "gold": true,
+  "score": 61,
+  "slug": "whatsapp"
+ },
+ {
+  "id": 29,
+  "name": "Aircall",
+  "category": "Communications",
+  "one_liner": "Cloud phone system for sales/support.",
+  "auth": [
+   "Basic",
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "Trial; api_id:api_token Basic; OAuth via partner program.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "none",
+  "verdict": "build_now",
+  "blocker": "OAuth requires Technology Partner approval",
+  "docs_url": "https://developer.aircall.io/api-references/",
+  "evidence": [
+   "https://developer.aircall.io/api-references/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "verdict",
+    "from": "build_caveat",
+    "to": "build_now",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": true,
+  "score": 68,
+  "slug": "aircall"
+ },
+ {
+  "id": 30,
+  "name": "Vonage",
+  "category": "Communications",
+  "one_liner": "Communications APIs: SMS, voice, video, verify.",
+  "auth": [
+   "API key",
+   "Basic",
+   "JWT"
+  ],
+  "access": "free",
+  "access_note": "Free trial credit on signup.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.vonage.com/en/api",
+  "evidence": [
+   "https://developer.vonage.com/en/getting-started/concepts/authentication",
+   "https://developer.vonage.com/en/api"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key",
+     "JWT"
+    ],
+    "to": [
+     "API key",
+     "Basic",
+     "JWT"
+    ],
+    "source": "gold",
+    "reason": "'Authorization: Basic base64(API_KEY:API_SECRET)' + JWT for apps"
+   },
+   {
+    "field": "access",
+    "from": "trial",
+    "to": "free",
+    "source": "gold",
+    "reason": "'When you create a Vonage account, an API key and secret will be created for you.'"
+   }
+  ],
+  "gold": true,
+  "score": 100,
+  "slug": "vonage"
+ },
+ {
+  "id": 31,
+  "name": "Google Ads",
+  "category": "Marketing & Ads",
+  "one_liner": "Google's search/display ad platform.",
+  "auth": [
+   "OAuth2",
+   "Developer token"
+  ],
+  "access": "approval",
+  "access_note": "Developer token: test access instant, Basic access needs application review.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Developer-token approval",
+  "docs_url": "https://developers.google.com/google-ads/api/docs/start",
+  "evidence": [
+   "https://developers.google.com/google-ads/api/docs/start"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 70,
+  "slug": "googleads"
+ },
+ {
+  "id": 32,
+  "name": "Meta Ads",
+  "category": "Marketing & Ads",
+  "one_liner": "Facebook/Instagram Marketing API.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "approval",
+  "access_note": "App Review + business verification for ads_management advanced access.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_caveat",
+  "blocker": "Meta App Review",
+  "docs_url": "https://developers.facebook.com/docs/marketing-apis",
+  "evidence": [
+   "https://developers.facebook.com/docs/marketing-apis"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 63,
+  "slug": "metaads"
+ },
+ {
+  "id": 33,
+  "name": "LinkedIn Ads",
+  "category": "Marketing & Ads",
+  "one_liner": "LinkedIn Marketing / Advertising API.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "gated",
+  "access_note": "Advertising API access requires application approval.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "none",
+  "verdict": "outreach",
+  "blocker": "Marketing Developer Platform approval",
+  "docs_url": "https://learn.microsoft.com/en-us/linkedin/marketing/",
+  "evidence": [
+   "https://learn.microsoft.com/en-us/linkedin/marketing/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 33,
+  "slug": "linkedin"
+ },
+ {
+  "id": 34,
+  "name": "GoHighLevel",
+  "category": "Marketing & Ads",
+  "one_liner": "All-in-one agency CRM/marketing automation.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "14-day trial; marketplace app OAuth or Private Integration token.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://marketplace.gohighlevel.com/docs/llms.txt",
+  "evidence": [
+   "https://marketplace.gohighlevel.com/docs/llms.txt",
+   "https://marketplace.gohighlevel.com/docs/oauth/CreateDeveloperAccount.md",
+   "https://composio.dev/toolkits/highlevel"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "docs_url",
+    "from": "https://highlevel.stoplight.io/docs/integrations/",
+    "to": "https://marketplace.gohighlevel.com/docs/llms.txt",
+    "source": "verifier",
+    "reason": "Stoplight page is JS-only; llms.txt has full text"
+   },
+   {
+    "field": "access",
+    "from": "trial",
+    "to": "free",
+    "source": "gold",
+    "reason": "'Click Sign Up to create a developer account.'"
+   },
+   {
+    "field": "slug",
+    "from": "gohighlevel",
+    "to": "highlevel",
+    "source": "verifier",
+    "reason": "Composio probe 404 on guessed slug 'gohighlevel'; 'highlevel' exists"
+   }
+  ],
+  "gold": true,
+  "score": 100,
+  "slug": "highlevel"
+ },
+ {
+  "id": 35,
+  "name": "Mailchimp",
+  "category": "Marketing & Ads",
+  "one_liner": "Email marketing and audience management.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; API key in account settings.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://mailchimp.com/developer/marketing/api/",
+  "evidence": [
+   "https://mailchimp.com/developer/marketing/api/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 93,
+  "slug": "mailchimp"
+ },
+ {
+  "id": 36,
+  "name": "Klaviyo",
+  "category": "Marketing & Ads",
+  "one_liner": "Ecommerce email/SMS marketing automation.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; private API keys.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.klaviyo.com/en/reference/api_overview",
+  "evidence": [
+   "https://developers.klaviyo.com/en/reference/api_overview"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "klaviyo"
+ },
+ {
+  "id": 37,
+  "name": "systeme.io",
+  "category": "Marketing & Ads",
+  "one_liner": "Funnel builder, courses and email marketing.",
+  "auth": [
+   "API key"
+  ],
+  "access": "free",
+  "access_note": "Free plan includes public API key.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "Narrow API (contacts, tags, courses)",
+  "docs_url": "https://developer.systeme.io/",
+  "evidence": [
+   "https://developer.systeme.io/docs/mcp-server",
+   "https://developer.systeme.io/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Docs guide 'MCP Server'"
+   }
+  ],
+  "gold": false,
+  "score": 85,
+  "slug": "systeme_io"
+ },
+ {
+  "id": 38,
+  "name": "Pinterest",
+  "category": "Marketing & Ads",
+  "one_liner": "Visual discovery; pins, boards and ads API.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "approval",
+  "access_note": "Trial access then Standard access via app review.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "community",
+  "verdict": "build_caveat",
+  "blocker": "Standard-access review",
+  "docs_url": "https://developers.pinterest.com/docs/api/v5/",
+  "evidence": [
+   "https://developers.pinterest.com/docs/api/v5/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 56,
+  "slug": "pinterest"
+ },
+ {
+  "id": 39,
+  "name": "Threads (Meta)",
+  "category": "Marketing & Ads",
+  "one_liner": "Meta's text social network; publishing API.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "approval",
+  "access_note": "Testers work immediately; public use needs App Review.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "community",
+  "verdict": "build_caveat",
+  "blocker": "Meta App Review",
+  "docs_url": "https://developers.facebook.com/docs/threads",
+  "evidence": [
+   "https://developers.facebook.com/docs/threads"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 48,
+  "slug": "threads"
+ },
+ {
+  "id": 40,
+  "name": "SendGrid",
+  "category": "Marketing & Ads",
+  "one_liner": "Transactional & marketing email delivery (Twilio).",
+  "auth": [
+   "API key"
+  ],
+  "access": "paid",
+  "access_note": "Free trial; API keys with scopes.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_caveat",
+  "blocker": "Paid plan + sender domain authentication",
+  "docs_url": "https://www.twilio.com/docs/sendgrid/api-reference",
+  "evidence": [
+   "https://www.twilio.com/docs/sendgrid/onboarding/email-api/build-and-test-your-application",
+   "https://www.twilio.com/docs/sendgrid/api-reference"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "access",
+    "from": "trial",
+    "to": "paid",
+    "source": "gold",
+    "reason": "'Twilio SendGrid offers three paid plans' (free plan retired)"
+   },
+   {
+    "field": "blocker",
+    "from": "",
+    "to": "Paid plan + sender domain authentication",
+    "source": "gold",
+    "reason": "Onboarding guide"
+   },
+   {
+    "field": "verdict",
+    "from": "build_now",
+    "to": "build_caveat",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": true,
+  "score": 68,
+  "slug": "sendgrid"
+ },
+ {
+  "id": 41,
+  "name": "Shopify",
+  "category": "Ecommerce",
+  "one_liner": "Commerce platform for online stores.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free Partner account + development stores.",
+  "api": "GraphQL",
+  "breadth": "broad",
+  "mcp": "none",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://shopify.dev/docs/api",
+  "evidence": [
+   "https://shopify.dev/docs/api/shopify-mcp",
+   "https://shopify.dev/docs/api"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "official",
+    "to": "none",
+    "source": "gold",
+    "reason": "'Coming soon: Shopify MCP isn't publicly available yet' (Dev MCP is docs-only)"
+   }
+  ],
+  "gold": true,
+  "score": 85,
+  "slug": "shopify"
+ },
+ {
+  "id": 42,
+  "name": "WooCommerce",
+  "category": "Ecommerce",
+  "one_liner": "Open-source ecommerce plugin for WordPress.",
+  "auth": [
+   "API key",
+   "Basic",
+   "OAuth1"
+  ],
+  "access": "oss",
+  "access_note": "Self-hosted; consumer key/secret generated in WP admin.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "Per-store base URL",
+  "docs_url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+  "evidence": [
+   "https://woocommerce.github.io/woocommerce-rest-api-docs/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key",
+     "Basic"
+    ],
+    "to": [
+     "API key",
+     "Basic",
+     "OAuth1"
+    ],
+    "source": "verifier",
+    "reason": "'Over HTTP you must use OAuth 1.0a one-legged authentication'"
+   }
+  ],
+  "gold": true,
+  "score": 95,
+  "slug": "woocommerce"
+ },
+ {
+  "id": 43,
+  "name": "BigCommerce",
+  "category": "Ecommerce",
+  "one_liner": "SaaS ecommerce platform for mid-market.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "trial",
+  "access_note": "Free trial store; store-level API account tokens.",
+  "api": "REST+GraphQL",
+  "breadth": "broad",
+  "mcp": "none",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.bigcommerce.com/docs/start",
+  "evidence": [
+   "https://developer.bigcommerce.com/docs/start"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 75,
+  "slug": "bigcommerce"
+ },
+ {
+  "id": 44,
+  "name": "Salesforce Commerce Cloud",
+  "category": "Ecommerce",
+  "one_liner": "Enterprise B2C/B2B commerce (SFCC).",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "gated",
+  "access_note": "Requires licensed instance + Account Manager API client.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "none",
+  "verdict": "outreach",
+  "blocker": "License / customer sandbox",
+  "docs_url": "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+  "evidence": [
+   "https://developer.salesforce.com/docs/commerce/commerce-api/overview"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": false,
+  "score": 40,
+  "slug": "salesforce_commerce"
+ },
+ {
+  "id": 45,
+  "name": "Magento (Adobe Commerce)",
+  "category": "Ecommerce",
+  "one_liner": "Open-source / Adobe enterprise ecommerce.",
+  "auth": [
+   "OAuth1",
+   "Token"
+  ],
+  "access": "oss",
+  "access_note": "Magento Open Source self-host free; Adobe Commerce paid.",
+  "api": "REST+GraphQL",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "Requires running instance",
+  "docs_url": "https://developer.adobe.com/commerce/webapi/",
+  "evidence": [
+   "https://developer.adobe.com/commerce/webapi/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "verdict",
+    "from": "build_caveat",
+    "to": "build_now",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": false,
+  "score": 88,
+  "slug": "magento"
+ },
+ {
+  "id": 46,
+  "name": "Squarespace",
+  "category": "Ecommerce",
+  "one_liner": "Website builder with commerce.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "paid",
+  "access_note": "API keys on paid commerce plans; OAuth needs partner request.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Paid plan; OAuth gated",
+  "docs_url": "https://developers.squarespace.com/commerce-apis/overview",
+  "evidence": [
+   "https://developers.squarespace.com/",
+   "https://developers.squarespace.com/commerce-apis/overview"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Developer platform nav: 'MCP > Connect a Client / Tools'"
+   }
+  ],
+  "gold": false,
+  "score": 60,
+  "slug": "squarespace"
+ },
+ {
+  "id": 47,
+  "name": "Ecwid",
+  "category": "Ecommerce",
+  "one_liner": "Embeddable ecommerce storefront (Lightspeed).",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "paid",
+  "access_note": "Custom app tokens require a paid plan.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "none",
+  "verdict": "build_caveat",
+  "blocker": "Paid plan",
+  "docs_url": "https://api-docs.ecwid.com/docs/get-started",
+  "evidence": [
+   "https://api-docs.ecwid.com/docs/get-started"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": false,
+  "score": 53,
+  "slug": "ecwid"
+ },
+ {
+  "id": 48,
+  "name": "Gumroad",
+  "category": "Ecommerce",
+  "one_liner": "Creator storefront for digital products.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free account; generate access token in app settings.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://gumroad.com/api",
+  "evidence": [
+   "https://gumroad.com/api"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 73,
+  "slug": "gumroad"
+ },
+ {
+  "id": 49,
+  "name": "Amazon Selling Partner",
+  "category": "Ecommerce",
+  "one_liner": "Amazon seller/vendor APIs (orders, listings, reports).",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "approval",
+  "access_note": "Developer registration + role approval; restricted data needs extra review.",
+  "api": "REST+GraphQL",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_caveat",
+  "blocker": "Developer-profile review; restricted roles (PII) need extra approval",
+  "docs_url": "https://developer-docs.amazon.com/sp-api/",
+  "evidence": [
+   "https://developer-docs.amazon.com/sp-api/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "api",
+    "from": "REST",
+    "to": "REST+GraphQL",
+    "source": "verifier",
+    "reason": "Data Kiosk: 'Request and filter data with a GraphQL query'"
+   },
+   {
+    "field": "access",
+    "from": "gated",
+    "to": "approval",
+    "source": "gold",
+    "reason": "Self-registration: Solution Provider Portal account -> developer profile (reviewed) -> sandbox app"
+   },
+   {
+    "field": "blocker",
+    "from": "Developer profile approval",
+    "to": "Developer-profile review; restricted roles (PII) need extra approval",
+    "source": "gold",
+    "reason": "Registration steps"
+   },
+   {
+    "field": "verdict",
+    "from": "outreach",
+    "to": "build_caveat",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": true,
+  "score": 63,
+  "slug": "amazon_sp"
+ },
+ {
+  "id": 50,
+  "name": "fanbasis",
+  "category": "Ecommerce",
+  "one_liner": "Creator monetization / checkout platform.",
+  "auth": [
+   "API key"
+  ],
+  "access": "gated",
+  "access_note": "No public API docs found.",
+  "api": "REST",
+  "breadth": "unknown",
+  "mcp": "official",
+  "verdict": "outreach",
+  "blocker": "Rebranded to Commas; APIs sold under 'Enterprise & APIs' (no public reference found); MCP in beta",
+  "docs_url": "https://www.fanbasis.com/",
+  "evidence": [
+   "https://docs.fanbasis.com/",
+   "https://www.fanbasis.com/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Site: 'MCP beta, Run Commas from your AI assistant'"
+   },
+   {
+    "field": "api",
+    "from": "unknown",
+    "to": "REST",
+    "source": "verifier",
+    "reason": "'Enterprise & APIs: embedded checkouts, multi-rail payouts, APIs and SDKs'"
+   },
+   {
+    "field": "blocker",
+    "from": "No public developer documentation",
+    "to": "Rebranded to Commas; APIs sold under 'Enterprise & APIs' (no public reference found); MCP in beta",
+    "source": "verifier",
+    "reason": "FanBasis is now Commas"
+   },
+   {
+    "field": "verdict",
+    "from": "unclear",
+    "to": "outreach",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": false,
+  "score": 35,
+  "slug": "fanbasis"
+ },
+ {
+  "id": 51,
+  "name": "DataForSEO",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "Pay-as-you-go SEO data APIs (SERP, keywords, backlinks).",
+  "auth": [
+   "Basic"
+  ],
+  "access": "trial",
+  "access_note": "Free trial credit; login/password Basic.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.dataforseo.com/v3/",
+  "evidence": [
+   "https://docs.dataforseo.com/v3/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 90,
+  "slug": "dataforseo"
+ },
+ {
+  "id": 52,
+  "name": "SE Ranking",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "SEO rank tracking & audit platform.",
+  "auth": [
+   "API key"
+  ],
+  "access": "paid",
+  "access_note": "API access as paid add-on.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Paid API units",
+  "docs_url": "https://seranking.com/api.html",
+  "evidence": [
+   "https://seranking.com/api.html"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": true,
+  "score": 68,
+  "slug": "se_ranking"
+ },
+ {
+  "id": 53,
+  "name": "Ahrefs",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "Backlink and SEO intelligence.",
+  "auth": [
+   "API key"
+  ],
+  "access": "paid",
+  "access_note": "API v3 on Enterprise plan.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Enterprise plan",
+  "docs_url": "https://docs.ahrefs.com/docs/api/reference/introduction",
+  "evidence": [
+   "https://docs.ahrefs.com/docs/api/reference/introduction"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 75,
+  "slug": "ahrefs"
+ },
+ {
+  "id": 54,
+  "name": "MrScraper",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "AI-powered web scraping service.",
+  "auth": [
+   "API key"
+  ],
+  "access": "trial",
+  "access_note": "Free credits on signup.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.mrscraper.com/",
+  "evidence": [
+   "https://docs.mrscraper.com/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Docs: 'MCP Server: Connect AI clients to MrScraper'"
+   }
+  ],
+  "gold": false,
+  "score": 75,
+  "slug": "mrscraper"
+ },
+ {
+  "id": 55,
+  "name": "Apify",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "Scraping/automation platform with Actor marketplace.",
+  "auth": [
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free plan with monthly credit.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.apify.com/api/v2",
+  "evidence": [
+   "https://docs.apify.com/api/v2"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 100,
+  "slug": "apify"
+ },
+ {
+  "id": 56,
+  "name": "Firecrawl",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "Crawl/scrape websites into LLM-ready markdown.",
+  "auth": [
+   "API key"
+  ],
+  "access": "free",
+  "access_note": "Free credits; API key on signup.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.firecrawl.dev/introduction",
+  "evidence": [
+   "https://docs.firecrawl.dev/introduction"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 93,
+  "slug": "firecrawl"
+ },
+ {
+  "id": 57,
+  "name": "Bright Data",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "Proxy network and web-data/scraper APIs.",
+  "auth": [
+   "API key"
+  ],
+  "access": "trial",
+  "access_note": "Free trial; API key in account.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "KYC for some proxy products",
+  "docs_url": "https://docs.brightdata.com/introduction",
+  "evidence": [
+   "https://docs.brightdata.com/introduction"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 90,
+  "slug": "brightdata"
+ },
+ {
+  "id": 58,
+  "name": "Sherlock",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "OSS CLI that hunts usernames across social networks.",
+  "auth": [
+   "None"
+  ],
+  "access": "oss",
+  "access_note": "No account; pip install.",
+  "api": "CLI",
+  "breadth": "narrow",
+  "mcp": "community",
+  "verdict": "wrap_local",
+  "blocker": "No hosted API; OSINT/privacy policy review",
+  "docs_url": "https://github.com/sherlock-project/sherlock",
+  "evidence": [
+   "https://github.com/sherlock-project/sherlock"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": true,
+  "score": 73,
+  "slug": "sherlock"
+ },
+ {
+  "id": 59,
+  "name": "Waterfall.io",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "Contact & company enrichment via waterfall of providers.",
+  "auth": [
+   "API key"
+  ],
+  "access": "gated",
+  "access_note": "API key after sales contact.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "none",
+  "verdict": "outreach",
+  "blocker": "Sales-gated access",
+  "docs_url": "https://waterfall.io/",
+  "evidence": [
+   "https://waterfall.io/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": false,
+  "score": 30,
+  "slug": "waterfall"
+ },
+ {
+  "id": 60,
+  "name": "Clay",
+  "category": "Data, SEO & Scraping",
+  "one_liner": "Data enrichment + GTM workflow spreadsheet.",
+  "auth": [
+   "API key"
+  ],
+  "access": "gated",
+  "access_note": "No general public API; webhooks in, enterprise API limited.",
+  "api": "Webhook",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "outreach",
+  "blocker": "No public read/write API",
+  "docs_url": "https://www.clay.com/university",
+  "evidence": [
+   "https://www.clay.com/university"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Clay University: 'Clay MCP for Reps / Clay MCP for Ops'"
+   }
+  ],
+  "gold": false,
+  "score": 45,
+  "slug": "clay"
+ },
+ {
+  "id": 61,
+  "name": "GitHub",
+  "category": "Developer & Infra",
+  "one_liner": "Code hosting, PRs, issues, Actions.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free account; PAT / GitHub App / OAuth app.",
+  "api": "REST+GraphQL",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.github.com/en/rest",
+  "evidence": [
+   "https://docs.github.com/en/rest"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 100,
+  "slug": "github"
+ },
+ {
+  "id": 62,
+  "name": "Vercel",
+  "category": "Developer & Infra",
+  "one_liner": "Frontend cloud: deployments, domains, edge.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Hobby plan; access tokens in account.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://vercel.com/docs/rest-api",
+  "evidence": [
+   "https://vercel.com/docs/rest-api"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "vercel"
+ },
+ {
+  "id": 63,
+  "name": "Netlify",
+  "category": "Developer & Infra",
+  "one_liner": "Web hosting/deploy platform.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; personal access token.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.netlify.com/api/get-started/",
+  "evidence": [
+   "https://docs.netlify.com/api/get-started/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "netlify"
+ },
+ {
+  "id": 64,
+  "name": "Cloudflare",
+  "category": "Developer & Infra",
+  "one_liner": "CDN, DNS, Workers, security.",
+  "auth": [
+   "Token",
+   "API key",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; scoped API tokens.",
+  "api": "REST+GraphQL",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.cloudflare.com/api/",
+  "evidence": [
+   "https://developers.cloudflare.com/api/",
+   "https://developers.cloudflare.com/analytics/graphql-api/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "Token",
+     "API key"
+    ],
+    "to": [
+     "Token",
+     "API key",
+     "OAuth2"
+    ],
+    "source": "verifier",
+    "reason": "API ref: 'OAuth Clients: Create OAuth Client'"
+   },
+   {
+    "field": "api",
+    "from": "REST",
+    "to": "REST+GraphQL",
+    "source": "verifier",
+    "reason": "GraphQL Analytics API referenced 15x"
+   }
+  ],
+  "gold": false,
+  "score": 100,
+  "slug": "cloudflare"
+ },
+ {
+  "id": 65,
+  "name": "Supabase",
+  "category": "Developer & Infra",
+  "one_liner": "Postgres backend-as-a-service.",
+  "auth": [
+   "Token",
+   "OAuth2",
+   "API key"
+  ],
+  "access": "free",
+  "access_note": "Free projects; PAT for Management API.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://supabase.com/docs/reference/api/introduction",
+  "evidence": [
+   "https://supabase.com/docs/reference/api/introduction"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "supabase"
+ },
+ {
+  "id": 66,
+  "name": "Neo4j",
+  "category": "Developer & Infra",
+  "one_liner": "Graph database (AuraDB cloud / self-host).",
+  "auth": [
+   "Basic",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "AuraDB Free; Basic for Query API, client creds for Aura API.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://neo4j.com/docs/query-api/current/",
+  "evidence": [
+   "https://neo4j.com/docs/query-api/current/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 93,
+  "slug": "neo4j"
+ },
+ {
+  "id": 67,
+  "name": "Snowflake",
+  "category": "Developer & Infra",
+  "one_liner": "Cloud data warehouse.",
+  "auth": [
+   "OAuth2",
+   "JWT",
+   "Token"
+  ],
+  "access": "trial",
+  "access_note": "30-day trial with credits.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.snowflake.com/en/developer-guide/sql-api/index",
+  "evidence": [
+   "https://docs.snowflake.com/en/developer-guide/sql-api/index"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 83,
+  "slug": "snowflake"
+ },
+ {
+  "id": 68,
+  "name": "MongoDB Atlas",
+  "category": "Developer & Infra",
+  "one_liner": "Managed MongoDB cloud.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free M0 cluster; API keys / service accounts.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://www.mongodb.com/docs/atlas/api/",
+  "evidence": [
+   "https://www.mongodb.com/docs/atlas/api/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 100,
+  "slug": "mongodb"
+ },
+ {
+  "id": 69,
+  "name": "Datadog",
+  "category": "Developer & Infra",
+  "one_liner": "Observability: metrics, logs, APM.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "14-day trial; API + Application keys.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.datadoghq.com/api/latest/",
+  "evidence": [
+   "https://docs.datadoghq.com/api/latest/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key"
+    ],
+    "to": [
+     "API key",
+     "OAuth2"
+    ],
+    "source": "verifier",
+    "reason": "API nav: 'Authorization Scopes for OAuth Clients'"
+   }
+  ],
+  "gold": false,
+  "score": 90,
+  "slug": "datadog"
+ },
+ {
+  "id": 70,
+  "name": "Sentry",
+  "category": "Developer & Infra",
+  "one_liner": "Error tracking & performance monitoring.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free developer plan; auth tokens.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.sentry.io/api/",
+  "evidence": [
+   "https://docs.sentry.io/api/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "sentry"
+ },
+ {
+  "id": 71,
+  "name": "Notion",
+  "category": "Productivity & PM",
+  "one_liner": "Docs, wikis and databases workspace.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free plan; internal integration token.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.notion.com/reference/intro",
+  "evidence": [
+   "https://developers.notion.com/reference/intro"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 93,
+  "slug": "notion"
+ },
+ {
+  "id": 72,
+  "name": "Airtable",
+  "category": "Productivity & PM",
+  "one_liner": "Spreadsheet-database hybrid.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; personal access tokens.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://airtable.com/developers/web/api/introduction",
+  "evidence": [
+   "https://airtable.com/developers/web/api/introduction"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 86,
+  "slug": "airtable"
+ },
+ {
+  "id": 73,
+  "name": "Linear",
+  "category": "Productivity & PM",
+  "one_liner": "Issue tracking for software teams.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; personal API keys.",
+  "api": "GraphQL",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://linear.app/developers/graphql",
+  "evidence": [
+   "https://linear.app/developers/graphql"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "linear"
+ },
+ {
+  "id": 74,
+  "name": "Jira",
+  "category": "Productivity & PM",
+  "one_liner": "Atlassian issue & project tracking.",
+  "auth": [
+   "OAuth2",
+   "Basic",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free cloud site; API token Basic.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+  "evidence": [
+   "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 100,
+  "slug": "jira"
+ },
+ {
+  "id": 75,
+  "name": "Asana",
+  "category": "Productivity & PM",
+  "one_liner": "Work/project management.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free plan; PAT.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.asana.com/docs/overview",
+  "evidence": [
+   "https://developers.asana.com/docs/overview"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 100,
+  "slug": "asana"
+ },
+ {
+  "id": 76,
+  "name": "Monday.com",
+  "category": "Productivity & PM",
+  "one_liner": "Work OS boards and automations.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free developer account; API token.",
+  "api": "GraphQL",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.monday.com/api-reference/docs",
+  "evidence": [
+   "https://developer.monday.com/api-reference/docs"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "monday"
+ },
+ {
+  "id": 77,
+  "name": "ClickUp",
+  "category": "Productivity & PM",
+  "one_liner": "All-in-one productivity / task management.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; personal API token.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.clickup.com/docs/Getting%20Started",
+  "evidence": [
+   "https://developer.clickup.com/docs/Getting%20Started"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 100,
+  "slug": "clickup"
+ },
+ {
+  "id": 78,
+  "name": "Coda",
+  "category": "Productivity & PM",
+  "one_liner": "Docs with tables, formulas and Packs.",
+  "auth": [
+   "Token"
+  ],
+  "access": "free",
+  "access_note": "Free plan; API token in account settings.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://coda.io/developers/apis/v1",
+  "evidence": [
+   "https://coda.io/developers/apis/v1"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 86,
+  "slug": "coda"
+ },
+ {
+  "id": 79,
+  "name": "Smartsheet",
+  "category": "Productivity & PM",
+  "one_liner": "Enterprise spreadsheet-style work management.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "trial",
+  "access_note": "Trial; API on paid plans.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+  "evidence": [
+   "https://developers.smartsheet.com/api/smartsheet/introduction"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 90,
+  "slug": "smartsheet"
+ },
+ {
+  "id": 80,
+  "name": "Harvest",
+  "category": "Productivity & PM",
+  "one_liner": "Time tracking and invoicing.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan (1 seat); PAT.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://help.getharvest.com/api-v2/",
+  "evidence": [
+   "https://help.getharvest.com/api-v2/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 86,
+  "slug": "harvest"
+ },
+ {
+  "id": 81,
+  "name": "Stripe",
+  "category": "Finance & Fintech",
+  "one_liner": "Online payments and billing.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free test mode keys instantly.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.stripe.com/api",
+  "evidence": [
+   "https://docs.stripe.com/api"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 100,
+  "slug": "stripe"
+ },
+ {
+  "id": 82,
+  "name": "Plaid",
+  "category": "Finance & Fintech",
+  "one_liner": "Bank-account connectivity (accounts, transactions).",
+  "auth": [
+   "API key"
+  ],
+  "access": "approval",
+  "access_note": "Sandbox free; production requires application.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Production approval + end-user Link flow",
+  "docs_url": "https://plaid.com/docs/api/",
+  "evidence": [
+   "https://plaid.com/docs/api/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 75,
+  "slug": "plaid"
+ },
+ {
+  "id": 83,
+  "name": "Binance",
+  "category": "Finance & Fintech",
+  "one_liner": "Crypto exchange trading API.",
+  "auth": [
+   "API key",
+   "HMAC"
+  ],
+  "access": "approval",
+  "access_note": "Account KYC required; testnet available.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "community",
+  "verdict": "build_caveat",
+  "blocker": "KYC + regional restrictions",
+  "docs_url": "https://github.com/binance/binance-spot-api-docs",
+  "evidence": [
+   "https://github.com/binance/binance-spot-api-docs"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "docs_url",
+    "from": "https://developers.binance.com/docs/binance-spot-api-docs/README",
+    "to": "https://github.com/binance/binance-spot-api-docs",
+    "source": "verifier",
+    "reason": "developers.binance.com timed out / bot-blocked; official GitHub mirror readable"
+   }
+  ],
+  "gold": false,
+  "score": 68,
+  "slug": "binance"
+ },
+ {
+  "id": 84,
+  "name": "Paygent Connect",
+  "category": "Finance & Fintech",
+  "one_liner": "Payment gateway built on NMI.",
+  "auth": [
+   "API key"
+  ],
+  "access": "gated",
+  "access_note": "Merchant account + underwriting required.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "none",
+  "verdict": "outreach",
+  "blocker": "Merchant underwriting",
+  "docs_url": "https://secure.nmi.com/merchants/resources/integration/integration_portal.php",
+  "evidence": [
+   "https://secure.nmi.com/merchants/resources/integration/integration_portal.php"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": false,
+  "score": 38,
+  "slug": "paygent"
+ },
+ {
+  "id": 85,
+  "name": "iPayX",
+  "category": "Finance & Fintech",
+  "one_liner": "FX-markup audit API for CFOs/fintechs (detects hidden FX spreads).",
+  "auth": [
+   "API key"
+  ],
+  "access": "free",
+  "access_note": "Docs sparse.",
+  "api": "REST",
+  "breadth": "unknown",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "Insufficient documentation",
+  "docs_url": "https://ipayx.ai/docs",
+  "evidence": [
+   "https://ipayx.ai/docs"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "'Real-time FX auditing API and MCP server for AI agents'"
+   },
+   {
+    "field": "one_liner",
+    "from": "AI-oriented payments platform.",
+    "to": "FX-markup audit API for CFOs/fintechs (detects hidden FX spreads).",
+    "source": "verifier",
+    "reason": "Docs describe 'FX forensic audit layer', not a payments processor"
+   },
+   {
+    "field": "access",
+    "from": "unknown",
+    "to": "free",
+    "source": "verifier",
+    "reason": "Docs + demo public, self-serve signup"
+   },
+   {
+    "field": "verdict",
+    "from": "unclear",
+    "to": "build_now",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": false,
+  "score": 75,
+  "slug": "ipayx"
+ },
+ {
+  "id": 86,
+  "name": "QuickBooks",
+  "category": "Finance & Fintech",
+  "one_liner": "Intuit SMB accounting.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free developer account + sandbox company.",
+  "api": "REST+GraphQL",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "Production keys need app assessment",
+  "docs_url": "https://developer.intuit.com/app/developer/qbo/docs/get-started",
+  "evidence": [
+   "https://developer.intuit.com/",
+   "https://developer.intuit.com/app/developer/qbo/docs/get-started"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "api",
+    "from": "REST",
+    "to": "REST+GraphQL",
+    "source": "verifier",
+    "reason": "'uses both the REST framework ... and GraphQL'"
+   }
+  ],
+  "gold": true,
+  "score": 95,
+  "slug": "quickbooks"
+ },
+ {
+  "id": 87,
+  "name": "Xero",
+  "category": "Finance & Fintech",
+  "one_liner": "Cloud accounting for SMBs.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free developer account + demo company.",
+  "api": "REST",
+  "breadth": "broad",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developer.xero.com/documentation/getting-started-guide/",
+  "evidence": [
+   "https://developer.xero.com/documentation/getting-started-guide/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 95,
+  "slug": "xero"
+ },
+ {
+  "id": 88,
+  "name": "Brex",
+  "category": "Finance & Fintech",
+  "one_liner": "Corporate cards and spend management.",
+  "auth": [
+   "OAuth2",
+   "Token"
+  ],
+  "access": "gated",
+  "access_note": "Requires Brex customer account; OAuth for partners.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "outreach",
+  "blocker": "Must be a Brex customer",
+  "docs_url": "https://developer.brex.com/",
+  "evidence": [
+   "https://developer.brex.com/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Developer portal nav: 'Brex MCP'"
+   },
+   {
+    "field": "verdict",
+    "from": "build_caveat",
+    "to": "outreach",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": false,
+  "score": 53,
+  "slug": "brex"
+ },
+ {
+  "id": 89,
+  "name": "Ramp",
+  "category": "Finance & Fintech",
+  "one_liner": "Corporate cards, bill pay, expense automation.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "gated",
+  "access_note": "Ramp customer; sandbox on request.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "outreach",
+  "blocker": "Must be a Ramp customer",
+  "docs_url": "https://docs.ramp.com/developer-api/v1/overview/introduction",
+  "evidence": [
+   "https://docs.ramp.com/developer-api/v1/overview/introduction"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "verdict",
+    "from": "build_caveat",
+    "to": "outreach",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": false,
+  "score": 48,
+  "slug": "ramp"
+ },
+ {
+  "id": 90,
+  "name": "PitchBook",
+  "category": "Finance & Fintech",
+  "one_liner": "Private-market data (companies, deals, investors).",
+  "auth": [
+   "API key"
+  ],
+  "access": "gated",
+  "access_note": "Enterprise subscription; contact sales.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "none",
+  "verdict": "outreach",
+  "blocker": "Enterprise data license",
+  "docs_url": "https://pitchbook.com/data/api",
+  "evidence": [
+   "https://pitchbook.com/data/api"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 38,
+  "slug": "pitchbook"
+ },
+ {
+  "id": 91,
+  "name": "NotebookLM",
+  "category": "AI & Media",
+  "one_liner": "Google's source-grounded research notebook.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "gated",
+  "access_note": "Only NotebookLM Enterprise API (Google Cloud, preview); consumer has none.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "none",
+  "verdict": "outreach",
+  "blocker": "Enterprise licence; API in preview",
+  "docs_url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+  "evidence": [
+   "https://composio.dev/toolkits/notebook_lm",
+   "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "slug",
+    "from": "notebooklm",
+    "to": "notebook_lm",
+    "source": "verifier",
+    "reason": "Composio probe 404 on 'notebooklm'; 'notebook_lm' exists"
+   }
+  ],
+  "gold": false,
+  "score": 25,
+  "slug": "notebook_lm"
+ },
+ {
+  "id": 92,
+  "name": "Otter AI",
+  "category": "AI & Media",
+  "one_liner": "Meeting transcription & notes.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "gated",
+  "access_note": "API for Enterprise; MCP server for users.",
+  "api": "MCP-only",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "No public REST API; MCP is the only agent surface",
+  "docs_url": "https://otter.ai/",
+  "evidence": [
+   "https://otter.ai/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "docs_url",
+    "from": "https://help.otter.ai/hc/en-us/articles/35287607466391-Otter-MCP-Server",
+    "to": "https://otter.ai/",
+    "source": "verifier",
+    "reason": "Help article 404/403 to bots"
+   },
+   {
+    "field": "api",
+    "from": "REST",
+    "to": "MCP-only",
+    "source": "gold",
+    "reason": "No public developer API on site; 'access your meeting knowledge through Otter's MCP Server'"
+   },
+   {
+    "field": "blocker",
+    "from": "Public API enterprise-only",
+    "to": "No public REST API; MCP is the only agent surface",
+    "source": "gold",
+    "reason": "Homepage"
+   }
+  ],
+  "gold": true,
+  "score": 40,
+  "slug": "otter"
+ },
+ {
+  "id": 93,
+  "name": "Fathom",
+  "category": "AI & Media",
+  "one_liner": "AI meeting recorder & summaries.",
+  "auth": [
+   "API key",
+   "OAuth2"
+  ],
+  "access": "free",
+  "access_note": "Free plan; API key in settings.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "community",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://developers.fathom.ai/",
+  "evidence": [
+   "https://developers.fathom.ai/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 78,
+  "slug": "fathom"
+ },
+ {
+  "id": 94,
+  "name": "Consensus",
+  "category": "AI & Media",
+  "one_liner": "AI search engine over scientific papers.",
+  "auth": [
+   "OAuth2"
+  ],
+  "access": "gated",
+  "access_note": "API by request for partners.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "outreach",
+  "blocker": "Partner API access",
+  "docs_url": "https://consensus.app/home/api/",
+  "evidence": [
+   "https://consensus.app/home/api/"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 40,
+  "slug": "consensus"
+ },
+ {
+  "id": 95,
+  "name": "Reducto",
+  "category": "AI & Media",
+  "one_liner": "Document parsing/extraction for LLMs.",
+  "auth": [
+   "API key"
+  ],
+  "access": "free",
+  "access_note": "Self-serve signup with free credits.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://docs.reducto.ai/overview",
+  "evidence": [
+   "https://docs.reducto.ai/overview"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Docs: 'Reducto MCP server'"
+   }
+  ],
+  "gold": false,
+  "score": 85,
+  "slug": "reducto"
+ },
+ {
+  "id": 96,
+  "name": "Devin",
+  "category": "AI & Media",
+  "one_liner": "Cognition's autonomous AI software engineer.",
+  "auth": [
+   "API key",
+   "Token"
+  ],
+  "access": "paid",
+  "access_note": "API keys on paid plans.",
+  "api": "REST",
+  "breadth": "medium",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Paid plan",
+  "docs_url": "https://docs.devin.ai/api-reference/overview",
+  "evidence": [
+   "https://docs.devin.ai/api-reference/authentication",
+   "https://docs.devin.ai/api-reference/overview"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [
+   {
+    "field": "auth",
+    "from": [
+     "API key"
+    ],
+    "to": [
+     "API key",
+     "Token"
+    ],
+    "source": "gold",
+    "reason": "Service-user keys ('cog_') and Personal Access Tokens"
+   },
+   {
+    "field": "verdict",
+    "from": "build_now",
+    "to": "build_caveat",
+    "source": "rule",
+    "reason": "verdict re-derived from verified access/api"
+   }
+  ],
+  "gold": true,
+  "score": 68,
+  "slug": "devin"
+ },
+ {
+  "id": 97,
+  "name": "higgsfield",
+  "category": "AI & Media",
+  "one_liner": "Generative video/image content suite.",
+  "auth": [
+   "API key"
+  ],
+  "access": "paid",
+  "access_note": "Credits purchase required.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Paid credits",
+  "docs_url": "https://higgsfield.ai/cli",
+  "evidence": [
+   "https://higgsfield.ai/cli"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [
+   {
+    "field": "mcp",
+    "from": "none",
+    "to": "official",
+    "source": "verifier",
+    "reason": "Product nav: 'MCP', 'Higgsfield CLI for any AI'"
+   }
+  ],
+  "gold": false,
+  "score": 60,
+  "slug": "higgsfield"
+ },
+ {
+  "id": 98,
+  "name": "Mermaid CLI",
+  "category": "AI & Media",
+  "one_liner": "OSS CLI rendering Mermaid diagrams to SVG/PNG/PDF.",
+  "auth": [
+   "None"
+  ],
+  "access": "oss",
+  "access_note": "npm install; no account.",
+  "api": "CLI",
+  "breadth": "narrow",
+  "mcp": "community",
+  "verdict": "wrap_local",
+  "blocker": "No hosted API; needs sandbox runtime",
+  "docs_url": "https://github.com/mermaid-js/mermaid-cli",
+  "evidence": [
+   "https://github.com/mermaid-js/mermaid-cli"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": false,
+  "changes": [],
+  "gold": false,
+  "score": 73,
+  "slug": "mermaid"
+ },
+ {
+  "id": 99,
+  "name": "YouTube Transcript",
+  "category": "AI & Media",
+  "one_liner": "Hosted API returning YouTube video transcripts.",
+  "auth": [
+   "API key"
+  ],
+  "access": "trial",
+  "access_note": "Free credits on signup.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_now",
+  "blocker": "",
+  "docs_url": "https://transcriptapi.com/docs",
+  "evidence": [
+   "https://transcriptapi.com/docs"
+  ],
+  "llms_txt": true,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": true,
+  "score": 75,
+  "slug": "youtube_transcript"
+ },
+ {
+  "id": 100,
+  "name": "Grain",
+  "category": "AI & Media",
+  "one_liner": "AI meeting notes & recording for revenue teams.",
+  "auth": [
+   "Token",
+   "OAuth2"
+  ],
+  "access": "paid",
+  "access_note": "API on Business plan.",
+  "api": "REST",
+  "breadth": "narrow",
+  "mcp": "official",
+  "verdict": "build_caveat",
+  "blocker": "Paid plan for API",
+  "docs_url": "https://developers.grain.com/",
+  "evidence": [
+   "https://developers.grain.com/"
+  ],
+  "llms_txt": false,
+  "composio_toolkit": true,
+  "changes": [],
+  "gold": false,
+  "score": 60,
+  "slug": "grain"
+ }
+]

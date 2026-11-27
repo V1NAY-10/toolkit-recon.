@@ -1,0 +1,329 @@
+{
+  "n_apps_sampled": 30,
+  "n_apps_scored": 29,
+  "fields": {
+    "auth": {
+      "n": 28,
+      "pass1": 22,
+      "pass2": 24,
+      "final": 28
+    },
+    "access": {
+      "n": 21,
+      "pass1": 17,
+      "pass2": 17,
+      "final": 21
+    },
+    "api": {
+      "n": 28,
+      "pass1": 25,
+      "pass2": 27,
+      "final": 28
+    },
+    "mcp": {
+      "n": 18,
+      "pass1": 15,
+      "pass2": 16,
+      "final": 18
+    },
+    "verdict": {
+      "n": 21,
+      "pass1": 19,
+      "pass2": 19,
+      "final": 21
+    }
+  },
+  "misses": {
+    "pass1": [
+      {
+        "id": 10,
+        "name": "DealCloud",
+        "field": "auth",
+        "said": [
+          "OAuth2"
+        ],
+        "truth": [
+          "OAuth2",
+          "API key"
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Plain",
+        "field": "auth",
+        "said": [
+          "API key"
+        ],
+        "truth": [
+          "API key",
+          "OAuth2"
+        ]
+      },
+      {
+        "id": 30,
+        "name": "Vonage",
+        "field": "auth",
+        "said": [
+          "API key",
+          "JWT"
+        ],
+        "truth": [
+          "API key",
+          "Basic",
+          "JWT"
+        ]
+      },
+      {
+        "id": 28,
+        "name": "WhatsApp Business",
+        "field": "auth",
+        "said": [
+          "OAuth2",
+          "Token"
+        ],
+        "truth": [
+          "Token"
+        ]
+      },
+      {
+        "id": 42,
+        "name": "WooCommerce",
+        "field": "auth",
+        "said": [
+          "API key",
+          "Basic"
+        ],
+        "truth": [
+          "API key",
+          "Basic",
+          "OAuth1"
+        ]
+      },
+      {
+        "id": 96,
+        "name": "Devin",
+        "field": "auth",
+        "said": [
+          "API key"
+        ],
+        "truth": [
+          "API key",
+          "Token"
+        ]
+      },
+      {
+        "id": 30,
+        "name": "Vonage",
+        "field": "access",
+        "said": "trial",
+        "truth": "free"
+      },
+      {
+        "id": 40,
+        "name": "SendGrid",
+        "field": "access",
+        "said": "trial",
+        "truth": "paid"
+      },
+      {
+        "id": 34,
+        "name": "GoHighLevel",
+        "field": "access",
+        "said": "trial",
+        "truth": "free"
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "field": "access",
+        "said": "gated",
+        "truth": "approval"
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "field": "api",
+        "said": "REST",
+        "truth": "REST+GraphQL"
+      },
+      {
+        "id": 86,
+        "name": "QuickBooks",
+        "field": "api",
+        "said": "REST",
+        "truth": "REST+GraphQL"
+      },
+      {
+        "id": 92,
+        "name": "Otter AI",
+        "field": "api",
+        "said": "REST",
+        "truth": "MCP-only"
+      },
+      {
+        "id": 10,
+        "name": "DealCloud",
+        "field": "mcp",
+        "said": "none",
+        "truth": "official"
+      },
+      {
+        "id": 14,
+        "name": "Front",
+        "field": "mcp",
+        "said": "community",
+        "truth": "official"
+      },
+      {
+        "id": 41,
+        "name": "Shopify",
+        "field": "mcp",
+        "said": "official",
+        "truth": "none"
+      },
+      {
+        "id": 40,
+        "name": "SendGrid",
+        "field": "verdict",
+        "said": "build_now",
+        "truth": "build_caveat"
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "field": "verdict",
+        "said": "outreach",
+        "truth": "build_caveat"
+      }
+    ],
+    "pass2": [
+      {
+        "id": 10,
+        "name": "DealCloud",
+        "field": "auth",
+        "said": [
+          "OAuth2"
+        ],
+        "truth": [
+          "OAuth2",
+          "API key"
+        ]
+      },
+      {
+        "id": 30,
+        "name": "Vonage",
+        "field": "auth",
+        "said": [
+          "API key",
+          "JWT"
+        ],
+        "truth": [
+          "API key",
+          "Basic",
+          "JWT"
+        ]
+      },
+      {
+        "id": 28,
+        "name": "WhatsApp Business",
+        "field": "auth",
+        "said": [
+          "OAuth2",
+          "Token"
+        ],
+        "truth": [
+          "Token"
+        ]
+      },
+      {
+        "id": 96,
+        "name": "Devin",
+        "field": "auth",
+        "said": [
+          "API key"
+        ],
+        "truth": [
+          "API key",
+          "Token"
+        ]
+      },
+      {
+        "id": 30,
+        "name": "Vonage",
+        "field": "access",
+        "said": "trial",
+        "truth": "free"
+      },
+      {
+        "id": 40,
+        "name": "SendGrid",
+        "field": "access",
+        "said": "trial",
+        "truth": "paid"
+      },
+      {
+        "id": 34,
+        "name": "GoHighLevel",
+        "field": "access",
+        "said": "trial",
+        "truth": "free"
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "field": "access",
+        "said": "gated",
+        "truth": "approval"
+      },
+      {
+        "id": 92,
+        "name": "Otter AI",
+        "field": "api",
+        "said": "REST",
+        "truth": "MCP-only"
+      },
+      {
+        "id": 14,
+        "name": "Front",
+        "field": "mcp",
+        "said": "community",
+        "truth": "official"
+      },
+      {
+        "id": 41,
+        "name": "Shopify",
+        "field": "mcp",
+        "said": "official",
+        "truth": "none"
+      },
+      {
+        "id": 40,
+        "name": "SendGrid",
+        "field": "verdict",
+        "said": "build_now",
+        "truth": "build_caveat"
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "field": "verdict",
+        "said": "outreach",
+        "truth": "build_caveat"
+      }
+    ],
+    "final": []
+  },
+  "n_field_checks": 116,
+  "pass1_acc": 84.5,
+  "pass2_acc": 88.8,
+  "final_acc": 100.0,
+  "defeated": [
+    {
+      "id": 90,
+      "truth": {},
+      "checked_by": "DEFEATED: 403 to every automated fetch",
+      "source": "https://pitchbook.com/data/api",
+      "note": "Not scored; needs a human with a browser/sales contact"
+    }
+  ]
+}

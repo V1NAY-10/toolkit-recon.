@@ -1,0 +1,6768 @@
+{
+  "v1": {
+    "totals": {
+      "supported": 250,
+      "contradicted": 67,
+      "no_evidence": 40
+    },
+    "apps": [
+      {
+        "id": 1,
+        "name": "Salesforce",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "18 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "no_evidence",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "HubSpot",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "46 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "35 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Pipedrive",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "25 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Attio",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "228 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "17 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 9x but claim says REST",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Twenty",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "10 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 168x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Podio",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "16 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Zoho CRM",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Close",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "44 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "52 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Copper",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "12 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 55x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "DealCloud",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "11 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 18x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "Zendesk",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "50 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "Intercom",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "29 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "30 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Freshdesk",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "411 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 242x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "name": "Front",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "82 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "37 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "Pylon",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 10x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "LiveAgent",
+        "checks": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 404",
+            "led_to_fix": true
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 4x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Plain",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "41 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 151x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "Help Scout",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "12 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "Gorgias",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "3 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "7 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "name": "Gladly",
+        "checks": [
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "5 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "16 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "name": "Slack",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "Twilio",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "103 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 20x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "name": "Zoho Cliq",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "412 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "name": "Lark (Larksuite)",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "Pumble",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "55 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 8x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "name": "Discord",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "88 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "13 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "Telegram",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "name": "WhatsApp Business",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "4 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "name": "Aircall",
+        "checks": [
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "14 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "45 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "name": "Vonage",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "4 mentions"
+          },
+          {
+            "field": "auth:JWT",
+            "status": "supported",
+            "detail": "33 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "name": "Google Ads",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "59 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "name": "Meta Ads",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "6 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "name": "LinkedIn Ads",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "66 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "name": "GoHighLevel",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "name": "Mailchimp",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "14 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "name": "Klaviyo",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "67 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "152 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "name": "systeme.io",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 3x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "name": "Pinterest",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "name": "Threads (Meta)",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "name": "SendGrid",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "64 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "name": "Shopify",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "3 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "9 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "name": "WooCommerce",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "21 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "6 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 8x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "name": "BigCommerce",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "11 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 13x",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "name": "Salesforce Commerce Cloud",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 750 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "name": "Magento (Adobe Commerce)",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 1433 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "name": "Squarespace",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "44 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 18x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "name": "Ecwid",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "3 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 2x",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "name": "Gumroad",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "9 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 8x but claim says REST",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "name": "fanbasis",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 1x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "name": "DataForSEO",
+        "checks": [
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "5 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "name": "SE Ranking",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "19 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 6x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "name": "Ahrefs",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "31 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "name": "MrScraper",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 16x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "name": "Apify",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "20 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "name": "Firecrawl",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "68 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 36x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "name": "Bright Data",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "180 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "name": "Sherlock",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 11x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says CLI",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 59,
+        "name": "Waterfall.io",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "10 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "name": "Clay",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 71x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "name": "GitHub",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "50 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "93 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "name": "Vercel",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "18 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "6 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "name": "Netlify",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "17 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "7 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "name": "Cloudflare",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "31 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 68x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 15x but claim says REST",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "name": "Supabase",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "9 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "26 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "25 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "name": "Neo4j",
+        "checks": [
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 15x but claim says REST",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 67,
+        "name": "Snowflake",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "25 mentions"
+          },
+          {
+            "field": "auth:JWT",
+            "status": "supported",
+            "detail": "51 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "name": "MongoDB Atlas",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:enterprise, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says REST",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "name": "Datadog",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "11 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 17x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "name": "Sentry",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "17 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "44 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 71,
+        "name": "Notion",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "23 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "38 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 72,
+        "name": "Airtable",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 163 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 73,
+        "name": "Linear",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "16 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "183 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 74,
+        "name": "Jira",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "91 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "17 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "55 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 75,
+        "name": "Asana",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "121 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "62 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 76,
+        "name": "Monday.com",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "30 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "29 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 77,
+        "name": "ClickUp",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "15 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "30 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "name": "Coda",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "187 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "name": "Smartsheet",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "10 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "name": "Harvest",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "20 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "20 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 81,
+        "name": "Stripe",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "33 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "name": "Plaid",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "10 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 131x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "name": "Binance",
+        "checks": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 0",
+            "led_to_fix": true
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "name": "Paygent Connect",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "99 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 17x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "name": "iPayX",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 10x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 86,
+        "name": "QuickBooks",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "39 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 38x but claim says REST",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 87,
+        "name": "Xero",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 38 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "name": "Brex",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "11 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 40x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "name": "Ramp",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "name": "PitchBook",
+        "checks": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 403",
+            "led_to_fix": false
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 91,
+        "name": "NotebookLM",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "4 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "name": "Otter AI",
+        "checks": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 404",
+            "led_to_fix": true
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 93,
+        "name": "Fathom",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "48 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "78 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 94,
+        "name": "Consensus",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 95,
+        "name": "Reducto",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "39 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 107x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 96,
+        "name": "Devin",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "329 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 97,
+        "name": "higgsfield",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 29x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "name": "Mermaid CLI",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 11x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says CLI",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 99,
+        "name": "YouTube Transcript",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "42 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 48x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 100,
+        "name": "Grain",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "22 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      }
+    ],
+    "review_queue": [
+      {
+        "id": 1,
+        "name": "Salesforce",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "no_evidence",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Pipedrive",
+        "flags": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Attio",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 9x but claim says REST",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Twenty",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 168x but claim omits it",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Zoho CRM",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Copper",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 55x but claim omits it",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "DealCloud",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 18x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "Zendesk",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Freshdesk",
+        "flags": [
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 242x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "Pylon",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 10x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "LiveAgent",
+        "flags": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 404",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 4x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Plain",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 151x but claim omits it",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "Help Scout",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "Gorgias",
+        "flags": [
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "name": "Gladly",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "Twilio",
+        "flags": [
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 20x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "name": "Zoho Cliq",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "name": "Lark (Larksuite)",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "Pumble",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 8x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "name": "Discord",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "Telegram",
+        "flags": [
+          {
+            "field": "auth:Token",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "name": "GoHighLevel",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "name": "Mailchimp",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "name": "systeme.io",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 3x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "name": "Pinterest",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "name": "Threads (Meta)",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "name": "SendGrid",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "name": "WooCommerce",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 8x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "name": "BigCommerce",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 13x",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "name": "Salesforce Commerce Cloud",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 750 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "name": "Magento (Adobe Commerce)",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 1433 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "name": "Squarespace",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 18x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "name": "Ecwid",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 2x",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 8x but claim says REST",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "name": "fanbasis",
+        "flags": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 1x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "name": "DataForSEO",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "name": "SE Ranking",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 6x but claim omits it",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "name": "MrScraper",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 16x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "name": "Firecrawl",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 36x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "name": "Sherlock",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 11x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says CLI",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "name": "Clay",
+        "flags": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 71x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "name": "Vercel",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "name": "Netlify",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:enterprise",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "name": "Cloudflare",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 68x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 15x but claim says REST",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "name": "Neo4j",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 15x but claim says REST",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "name": "MongoDB Atlas",
+        "flags": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:enterprise, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says REST",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "name": "Datadog",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 17x but claim omits it",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 72,
+        "name": "Airtable",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 163 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 73,
+        "name": "Linear",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 74,
+        "name": "Jira",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 75,
+        "name": "Asana",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 76,
+        "name": "Monday.com",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 77,
+        "name": "ClickUp",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:enterprise",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "name": "Coda",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "name": "Harvest",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 81,
+        "name": "Stripe",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "name": "Plaid",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 131x but claim omits it",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "name": "Binance",
+        "flags": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 0",
+            "led_to_fix": true
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "name": "Paygent Connect",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 17x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "name": "iPayX",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 10x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 86,
+        "name": "QuickBooks",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 38x but claim says REST",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 87,
+        "name": "Xero",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 38 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "name": "Brex",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 40x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "name": "PitchBook",
+        "flags": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 403",
+            "led_to_fix": false
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "name": "Otter AI",
+        "flags": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 404",
+            "led_to_fix": true
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 95,
+        "name": "Reducto",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:enterprise",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 107x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 97,
+        "name": "higgsfield",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 29x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "name": "Mermaid CLI",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 11x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales, gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says CLI",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 99,
+        "name": "YouTube Transcript",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 48x but claim omits it",
+            "led_to_fix": false
+          }
+        ]
+      }
+    ],
+    "contradicted_true": 27,
+    "contradicted_false": 40,
+    "precision": 40.3
+  },
+  "v2": {
+    "totals": {
+      "supported": 264,
+      "no_evidence": 42,
+      "contradicted": 47
+    },
+    "apps": [
+      {
+        "id": 1,
+        "name": "Salesforce",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "18 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "no_evidence",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "HubSpot",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "46 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "35 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Pipedrive",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "25 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Attio",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "219 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "17 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Twenty",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "10 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 168x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Podio",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "16 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Zoho CRM",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Close",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "44 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "32 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Copper",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "12 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 55x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "DealCloud",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "11 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 18x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "Zendesk",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "50 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "Intercom",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "24 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "30 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Freshdesk",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "411 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 242x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "name": "Front",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "77 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "37 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "Pylon",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 8x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "LiveAgent",
+        "checks": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 404",
+            "led_to_fix": true
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 4x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Plain",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "41 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 129x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "Help Scout",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "12 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "Gorgias",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "3 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "7 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "name": "Gladly",
+        "checks": [
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "5 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "16 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "name": "Slack",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "Twilio",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "103 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 20x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "name": "Zoho Cliq",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "412 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "name": "Lark (Larksuite)",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "Pumble",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "55 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 8x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "name": "Discord",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "88 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "13 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "Telegram",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "name": "WhatsApp Business",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "4 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "name": "Aircall",
+        "checks": [
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "14 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "45 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "name": "Vonage",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "4 mentions"
+          },
+          {
+            "field": "auth:JWT",
+            "status": "supported",
+            "detail": "33 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "name": "Google Ads",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "37 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "name": "Meta Ads",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "6 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "name": "LinkedIn Ads",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "66 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "name": "GoHighLevel",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "name": "Mailchimp",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "14 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "name": "Klaviyo",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "67 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "151 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "name": "systeme.io",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 3x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "name": "Pinterest",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "name": "Threads (Meta)",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "name": "SendGrid",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "64 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "name": "Shopify",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "3 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "9 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "name": "WooCommerce",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "21 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "6 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 8x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "name": "BigCommerce",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "11 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 11x",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "name": "Salesforce Commerce Cloud",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 750 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "name": "Magento (Adobe Commerce)",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 1433 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "name": "Squarespace",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "40 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 18x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "name": "Ecwid",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "3 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "name": "Gumroad",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "9 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 8x but claim says REST",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "name": "fanbasis",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 1x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "name": "DataForSEO",
+        "checks": [
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "5 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "name": "SE Ranking",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "19 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "name": "Ahrefs",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "31 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "name": "MrScraper",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 16x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "name": "Apify",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "20 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "name": "Firecrawl",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "68 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "name": "Bright Data",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "180 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "name": "Sherlock",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 11x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says CLI",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 59,
+        "name": "Waterfall.io",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "10 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "name": "Clay",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 71x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "name": "GitHub",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "50 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "93 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "name": "Vercel",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "18 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "name": "Netlify",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "17 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "7 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "name": "Cloudflare",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "31 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 68x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 15x but claim says REST",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "name": "Supabase",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "9 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "22 mentions"
+          },
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "25 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "name": "Neo4j",
+        "checks": [
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 6x but claim says REST",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 67,
+        "name": "Snowflake",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "25 mentions"
+          },
+          {
+            "field": "auth:JWT",
+            "status": "supported",
+            "detail": "51 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "name": "MongoDB Atlas",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says REST",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "name": "Datadog",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "11 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 17x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "name": "Sentry",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "17 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "44 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 71,
+        "name": "Notion",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "21 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "38 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 72,
+        "name": "Airtable",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 163 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 73,
+        "name": "Linear",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "16 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "183 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 74,
+        "name": "Jira",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "91 mentions"
+          },
+          {
+            "field": "auth:Basic",
+            "status": "supported",
+            "detail": "17 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "55 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 75,
+        "name": "Asana",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "120 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "62 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 76,
+        "name": "Monday.com",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "30 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "15 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "supported",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 77,
+        "name": "ClickUp",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "15 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "26 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "name": "Coda",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "187 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "name": "Smartsheet",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "10 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "name": "Harvest",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "20 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "20 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 81,
+        "name": "Stripe",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "33 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "name": "Plaid",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "10 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 72x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "name": "Binance",
+        "checks": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 0",
+            "led_to_fix": true
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "name": "Paygent Connect",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "99 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 15x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "name": "iPayX",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "1 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 10x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 86,
+        "name": "QuickBooks",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "38 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 38x but claim says REST",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 87,
+        "name": "Xero",
+        "checks": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 38 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "name": "Brex",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "4 mentions"
+          },
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 40x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "name": "Ramp",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "name": "PitchBook",
+        "checks": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 403",
+            "led_to_fix": false
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 91,
+        "name": "NotebookLM",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "4 mentions"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "name": "Otter AI",
+        "checks": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 404",
+            "led_to_fix": true
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 93,
+        "name": "Fathom",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "48 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "74 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 94,
+        "name": "Consensus",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 95,
+        "name": "Reducto",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "39 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 107x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 96,
+        "name": "Devin",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "329 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 97,
+        "name": "higgsfield",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "2 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 29x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "name": "Mermaid CLI",
+        "checks": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 11x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says CLI",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 99,
+        "name": "YouTube Transcript",
+        "checks": [
+          {
+            "field": "auth:API key",
+            "status": "supported",
+            "detail": "42 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 10x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 100,
+        "name": "Grain",
+        "checks": [
+          {
+            "field": "auth:Token",
+            "status": "supported",
+            "detail": "8 mentions"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "supported",
+            "detail": "18 mentions"
+          },
+          {
+            "field": "access",
+            "status": "supported",
+            "detail": "no conflicting gating language"
+          },
+          {
+            "field": "mcp",
+            "status": "supported",
+            "detail": "MCP mention check"
+          }
+        ]
+      }
+    ],
+    "review_queue": [
+      {
+        "id": 1,
+        "name": "Salesforce",
+        "flags": [
+          {
+            "field": "api",
+            "status": "no_evidence",
+            "detail": "GraphQL check"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Pipedrive",
+        "flags": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Twenty",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 168x but claim omits it",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Zoho CRM",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Copper",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 55x but claim omits it",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "DealCloud",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 18x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "Zendesk",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Freshdesk",
+        "flags": [
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 242x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "Pylon",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 8x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "LiveAgent",
+        "flags": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 404",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 4x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Plain",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 129x but claim omits it",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "Help Scout",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "Gorgias",
+        "flags": [
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "name": "Gladly",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "Twilio",
+        "flags": [
+          {
+            "field": "auth:Basic",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 20x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "name": "Lark (Larksuite)",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "Pumble",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 8x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "name": "Discord",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "Telegram",
+        "flags": [
+          {
+            "field": "auth:Token",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "name": "GoHighLevel",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "name": "Mailchimp",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:partner",
+            "led_to_fix": false
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "name": "systeme.io",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 3x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "name": "Pinterest",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "name": "Threads (Meta)",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "name": "SendGrid",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "name": "WooCommerce",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 8x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "name": "BigCommerce",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 11x",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "name": "Salesforce Commerce Cloud",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 750 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "name": "Magento (Adobe Commerce)",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 1433 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "name": "Squarespace",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 18x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "name": "Gumroad",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "name": "Amazon Selling Partner",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 8x but claim says REST",
+            "led_to_fix": true
+          },
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "name": "fanbasis",
+        "flags": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 1x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "name": "DataForSEO",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "name": "MrScraper",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 16x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "name": "Sherlock",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 11x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says CLI",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "name": "Clay",
+        "flags": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 71x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "name": "Cloudflare",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 68x but claim omits it",
+            "led_to_fix": true
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 15x but claim says REST",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "name": "Neo4j",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 6x but claim says REST",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "name": "MongoDB Atlas",
+        "flags": [
+          {
+            "field": "auth:API key",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says REST",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "name": "Datadog",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 17x but claim omits it",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 72,
+        "name": "Airtable",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 163 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 74,
+        "name": "Jira",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "name": "Harvest",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "no_evidence",
+            "detail": "MCP mention check"
+          }
+        ]
+      },
+      {
+        "id": 81,
+        "name": "Stripe",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed self-serve but docs contain gating language: gate:contact_sales",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "name": "Plaid",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 72x but claim omits it",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "name": "Binance",
+        "flags": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 0",
+            "led_to_fix": true
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "name": "Paygent Connect",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 15x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "name": "iPayX",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 10x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 86,
+        "name": "QuickBooks",
+        "flags": [
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 38x but claim says REST",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 87,
+        "name": "Xero",
+        "flags": [
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 38 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "name": "Brex",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 40x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "name": "Ramp",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "name": "PitchBook",
+        "flags": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 403",
+            "led_to_fix": false
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 91,
+        "name": "NotebookLM",
+        "flags": [
+          {
+            "field": "access",
+            "status": "contradicted",
+            "detail": "claimed gated but docs show free/trial language and no sales/partner gate",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "name": "Otter AI",
+        "flags": [
+          {
+            "field": "docs_url",
+            "status": "contradicted",
+            "detail": "docs URL returned 404",
+            "led_to_fix": true
+          },
+          {
+            "field": "corpus",
+            "status": "no_evidence",
+            "detail": "only 0 chars extracted (JS-rendered or blocked) -> human/browser check"
+          }
+        ]
+      },
+      {
+        "id": 94,
+        "name": "Consensus",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "no_evidence",
+            "detail": "claimed method not mentioned on crawled pages"
+          }
+        ]
+      },
+      {
+        "id": 95,
+        "name": "Reducto",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 107x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 97,
+        "name": "higgsfield",
+        "flags": [
+          {
+            "field": "mcp",
+            "status": "contradicted",
+            "detail": "claim 'none' but docs mention MCP 29x",
+            "led_to_fix": true
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "name": "Mermaid CLI",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 11x but claim omits it",
+            "led_to_fix": false
+          },
+          {
+            "field": "api",
+            "status": "contradicted",
+            "detail": "docs mention GraphQL 5x but claim says CLI",
+            "led_to_fix": false
+          }
+        ]
+      },
+      {
+        "id": 99,
+        "name": "YouTube Transcript",
+        "flags": [
+          {
+            "field": "auth:OAuth2",
+            "status": "contradicted",
+            "detail": "docs mention OAuth 10x but claim omits it",
+            "led_to_fix": false
+          }
+        ]
+      }
+    ],
+    "contradicted_true": 27,
+    "contradicted_false": 20,
+    "precision": 57.4
+  }
+}

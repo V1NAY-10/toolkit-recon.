@@ -1,0 +1,3591 @@
+[
+  {
+    "id": 1,
+    "name": "Salesforce",
+    "pages": [
+      {
+        "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_rest.htm",
+        "status": 200,
+        "final_url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-oauth-and-connected-apps.html",
+        "status": 200,
+        "final_url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-oauth-and-connected-apps.html",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 7443,
+    "corpus_sha": "1532dad47583",
+    "llms_txt": true,
+    "llms_url": "https://developer.salesforce.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/salesforce"
+  },
+  {
+    "id": 2,
+    "name": "HubSpot",
+    "pages": [
+      {
+        "url": "https://developers.hubspot.com/docs/api/overview",
+        "status": 200,
+        "final_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.hubspot.com/docs/getting-started/introduction",
+        "status": 200,
+        "final_url": "https://developers.hubspot.com/docs/getting-started/introduction",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.hubspot.com/docs/api-reference/latest/authentication/manage-oauth-tokens",
+        "status": 200,
+        "final_url": "https://developers.hubspot.com/docs/api-reference/latest/authentication/manage-oauth-tokens",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 19361,
+    "corpus_sha": "2850c0c614b7",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/hubspot"
+  },
+  {
+    "id": 3,
+    "name": "Pipedrive",
+    "pages": [
+      {
+        "url": "https://developers.pipedrive.com/docs/api/v1",
+        "status": 200,
+        "final_url": "https://developers.pipedrive.com/docs/api/v1",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.pipedrive.com/docs/api/v1/Oauth",
+        "status": 200,
+        "final_url": "https://developers.pipedrive.com/docs/api/v1/Oauth",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 9271,
+    "corpus_sha": "ccaa330cfb0c",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/pipedrive"
+  },
+  {
+    "id": 4,
+    "name": "Attio",
+    "pages": [
+      {
+        "url": "https://docs.attio.com/rest-api/overview",
+        "status": 200,
+        "final_url": "https://docs.attio.com/rest-api/overview",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.attio.com/mcp/overview",
+        "status": 200,
+        "final_url": "https://docs.attio.com/mcp/overview",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.attio.com/rest-api/guides/authentication",
+        "status": 200,
+        "final_url": "https://docs.attio.com/rest-api/guides/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.attio.com/rest-api/guides/rate-limiting",
+        "status": 200,
+        "final_url": "https://docs.attio.com/rest-api/guides/rate-limiting",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.attio.com/rest-api/tutorials/connect-an-app-through-oauth",
+        "status": 200,
+        "final_url": "https://docs.attio.com/rest-api/tutorials/connect-an-app-through-oauth",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 637327,
+    "corpus_sha": "9f41fcd210f3",
+    "llms_txt": true,
+    "llms_url": "https://docs.attio.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/attio"
+  },
+  {
+    "id": 5,
+    "name": "Twenty",
+    "pages": [
+      {
+        "url": "https://twenty.com/developers",
+        "status": 200,
+        "final_url": "https://docs.twenty.com/developers/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.twenty.com/getting-started/introduction",
+        "status": 200,
+        "final_url": "https://docs.twenty.com/getting-started/introduction",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.twenty.com/developers/extend/oauth",
+        "status": 200,
+        "final_url": "https://docs.twenty.com/developers/extend/oauth",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 200260,
+    "corpus_sha": "ebfa2a2b5e68",
+    "llms_txt": true,
+    "llms_url": "https://docs.twenty.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/twenty"
+  },
+  {
+    "id": 6,
+    "name": "Podio",
+    "pages": [
+      {
+        "url": "https://developers.podio.com/doc",
+        "status": 200,
+        "final_url": "https://developers.podio.com/doc",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.podio.com/api-key",
+        "status": 200,
+        "final_url": "https://developers.podio.com/api-key",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.podio.com/authentication",
+        "status": 200,
+        "final_url": "https://developers.podio.com/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.podio.com/doc/oauth-authorization",
+        "status": 200,
+        "final_url": "https://developers.podio.com/doc/oauth-authorization",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 12984,
+    "corpus_sha": "4fb60f235d3e",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/podio"
+  },
+  {
+    "id": 7,
+    "name": "Zoho CRM",
+    "pages": [
+      {
+        "url": "https://www.zoho.com/crm/developer/docs/api/v8/",
+        "status": 200,
+        "final_url": "https://www.zoho.com/crm/developer/docs/api/v8/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 39263,
+    "corpus_sha": "203e3e03db76",
+    "llms_txt": true,
+    "llms_url": "https://www.zoho.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/zoho"
+  },
+  {
+    "id": 8,
+    "name": "Close",
+    "pages": [
+      {
+        "url": "https://developer.close.com/",
+        "status": 200,
+        "final_url": "https://developer.close.com/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.close.com/mcp",
+        "status": 200,
+        "final_url": "https://developer.close.com/mcp",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.close.com/api/overview/api-key-authentication",
+        "status": 200,
+        "final_url": "https://developer.close.com/api/overview/api-key-authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.close.com/integrations/create-an-oauth-app",
+        "status": 200,
+        "final_url": "https://developer.close.com/integrations/create-an-oauth-app",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 91315,
+    "corpus_sha": "2b6a29bbd050",
+    "llms_txt": true,
+    "llms_url": "https://developer.close.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/close"
+  },
+  {
+    "id": 9,
+    "name": "Copper",
+    "pages": [
+      {
+        "url": "https://developer.copper.com/",
+        "status": 200,
+        "final_url": "https://developer.copper.com/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.copper.com/introduction/authentication.html",
+        "status": 200,
+        "final_url": "https://developer.copper.com/introduction/authentication.html",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.copper.com/introduction/oauth/index.html",
+        "status": 200,
+        "final_url": "https://developer.copper.com/introduction/oauth/index.html",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.copper.com/introduction/oauth/quickstart.html",
+        "status": 200,
+        "final_url": "https://developer.copper.com/introduction/oauth/quickstart.html",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.copper.com/introduction/oauth/flow.html",
+        "status": 200,
+        "final_url": "https://developer.copper.com/introduction/oauth/flow.html",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 31675,
+    "corpus_sha": "65503ef80108",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/copper"
+  },
+  {
+    "id": 10,
+    "name": "DealCloud",
+    "pages": [
+      {
+        "url": "https://api.docs.dealcloud.com/",
+        "status": 200,
+        "final_url": "https://api.docs.dealcloud.com/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://api.docs.dealcloud.com/docs/apikeys",
+        "status": 200,
+        "final_url": "https://api.docs.dealcloud.com/docs/apikeys",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://api.docs.dealcloud.com/docs/token",
+        "status": 200,
+        "final_url": "https://api.docs.dealcloud.com/docs/token",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://api.docs.dealcloud.com/docs/publications/getting_started",
+        "status": 200,
+        "final_url": "https://api.docs.dealcloud.com/docs/publications/getting_started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://api.docs.dealcloud.com/docs/publications/getting_started/topics",
+        "status": 200,
+        "final_url": "https://api.docs.dealcloud.com/docs/publications/getting_started/topics",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 35618,
+    "corpus_sha": "8b49cdda4196",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/dealcloud"
+  },
+  {
+    "id": 11,
+    "name": "Zendesk",
+    "pages": [
+      {
+        "url": "https://developer.zendesk.com/api-reference/",
+        "status": 200,
+        "final_url": "https://developer.zendesk.com/api-reference/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.zendesk.com/api-reference/voice/talk-partner-edition-api/talk-partner-edition-api/",
+        "status": 200,
+        "final_url": "https://developer.zendesk.com/api-reference/voice/talk-partner-edition-api/introduction/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 143304,
+    "corpus_sha": "ce48fb8cfcad",
+    "llms_txt": true,
+    "llms_url": "https://developer.zendesk.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/zendesk"
+  },
+  {
+    "id": 12,
+    "name": "Intercom",
+    "pages": [
+      {
+        "url": "https://developers.intercom.com/docs",
+        "status": 200,
+        "final_url": "https://developers.intercom.com/docs",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+        "status": 200,
+        "final_url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "status": 200,
+        "final_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.intercom.com/docs/build-an-integration/getting-started/build-an-app-for-your-messenger",
+        "status": 200,
+        "final_url": "https://developers.intercom.com/docs/build-an-integration/getting-started/build-an-app-for-your-messenger",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.intercom.com/docs/build-an-integration/getting-started/build-an-app-for-your-messenger/sheets-app",
+        "status": 200,
+        "final_url": "https://developers.intercom.com/docs/build-an-integration/getting-started/build-an-app-for-your-messenger/sheets-app",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 308300,
+    "corpus_sha": "acc88f28e231",
+    "llms_txt": true,
+    "llms_url": "https://developers.intercom.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/intercom"
+  },
+  {
+    "id": 13,
+    "name": "Freshdesk",
+    "pages": [
+      {
+        "url": "https://developers.freshdesk.com/api/",
+        "status": 200,
+        "final_url": "https://developers.freshdesk.com/api/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 562241,
+    "corpus_sha": "e32a8cee75af",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/freshdesk"
+  },
+  {
+    "id": 14,
+    "name": "Front",
+    "pages": [
+      {
+        "url": "https://dev.frontapp.com/docs/welcome",
+        "status": 200,
+        "final_url": "https://dev.frontapp.com/docs/welcome",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://dev.frontapp.com/docs/partnering-with-front",
+        "status": 200,
+        "final_url": "https://dev.frontapp.com/docs/partnering-with-front",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://dev.frontapp.com/docs/core-api-getting-started",
+        "status": 200,
+        "final_url": "https://dev.frontapp.com/docs/core-api-getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://dev.frontapp.com/docs/authentication",
+        "status": 200,
+        "final_url": "https://dev.frontapp.com/docs/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://dev.frontapp.com/docs/oauth",
+        "status": 200,
+        "final_url": "https://dev.frontapp.com/docs/oauth",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 112127,
+    "corpus_sha": "eae419780bbe",
+    "llms_txt": true,
+    "llms_url": "https://dev.frontapp.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/front"
+  },
+  {
+    "id": 15,
+    "name": "Pylon",
+    "pages": [
+      {
+        "url": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+        "status": 200,
+        "final_url": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.usepylon.com/pylon-docs/getting-started/publish-your-docs",
+        "status": 200,
+        "final_url": "https://docs.usepylon.com/pylon-docs/getting-started/publish-your-docs",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.usepylon.com/pylon-docs/getting-started/setup",
+        "status": 200,
+        "final_url": "https://docs.usepylon.com/pylon-docs/getting-started/setup",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.usepylon.com/pylon-docs/getting-started/channel-configuration",
+        "status": 200,
+        "final_url": "https://docs.usepylon.com/pylon-docs/getting-started/channel-configuration",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.usepylon.com/pylon-docs/getting-started/user-guide",
+        "status": 200,
+        "final_url": "https://docs.usepylon.com/pylon-docs/getting-started/user-guide",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 52630,
+    "corpus_sha": "5e019d7c1748",
+    "llms_txt": true,
+    "llms_url": "https://docs.usepylon.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/pylon"
+  },
+  {
+    "id": 16,
+    "name": "LiveAgent",
+    "pages": [
+      {
+        "url": "https://www.liveagent.com/api/",
+        "status": 404,
+        "final_url": "https://www.liveagent.com/api/",
+        "error": "HTTP 404",
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 404,
+    "corpus_chars": 14971,
+    "corpus_sha": "c7673aeb3bd3",
+    "llms_txt": true,
+    "llms_url": "https://www.liveagent.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/liveagent"
+  },
+  {
+    "id": 17,
+    "name": "Plain",
+    "pages": [
+      {
+        "url": "https://www.plain.com/docs/api-reference/graphql",
+        "status": 200,
+        "final_url": "https://www.plain.com/docs/graphql/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://www.plain.com/docs/graphql/authentication",
+        "status": 200,
+        "final_url": "https://www.plain.com/docs/graphql/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.plain.com/docs/graphql/oauth",
+        "status": 200,
+        "final_url": "https://www.plain.com/docs/graphql/oauth",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.plain.com/docs/integrations/mcp-server",
+        "status": 200,
+        "final_url": "https://www.plain.com/docs/integrations/mcp-server",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.plain.com/docs/product/channels/chat-authentication",
+        "status": 200,
+        "final_url": "https://www.plain.com/docs/product/channels/chat-authentication",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 329411,
+    "corpus_sha": "bbc78b1ce902",
+    "llms_txt": true,
+    "llms_url": "https://www.plain.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/plain"
+  },
+  {
+    "id": 18,
+    "name": "Help Scout",
+    "pages": [
+      {
+        "url": "https://developer.helpscout.com/mailbox-api/",
+        "status": 200,
+        "final_url": "https://developer.helpscout.com/mailbox-api/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 43662,
+    "corpus_sha": "0c22f79a7b99",
+    "llms_txt": true,
+    "llms_url": "https://developer.helpscout.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/help_scout"
+  },
+  {
+    "id": 19,
+    "name": "Gorgias",
+    "pages": [
+      {
+        "url": "https://developers.gorgias.com/reference/introduction",
+        "status": 200,
+        "final_url": "https://developers.gorgias.com/reference/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.gorgias.com/reference/authentication",
+        "status": 200,
+        "final_url": "https://developers.gorgias.com/reference/authentication",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 29823,
+    "corpus_sha": "03b7e7bdfbaa",
+    "llms_txt": true,
+    "llms_url": "https://developers.gorgias.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/gorgias"
+  },
+  {
+    "id": 20,
+    "name": "Gladly",
+    "pages": [
+      {
+        "url": "https://developer.gladly.com/rest/",
+        "status": 200,
+        "final_url": "https://developer.gladly.com/rest/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 154936,
+    "corpus_sha": "1e4b307519dd",
+    "llms_txt": true,
+    "llms_url": "https://developer.gladly.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/gladly"
+  },
+  {
+    "id": 21,
+    "name": "Slack",
+    "pages": [
+      {
+        "url": "https://api.slack.com/methods",
+        "status": 200,
+        "final_url": "https://docs.slack.dev/reference/methods/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 5958,
+    "corpus_sha": "4f10ab9dfdb7",
+    "llms_txt": true,
+    "llms_url": "https://docs.slack.dev/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/slack"
+  },
+  {
+    "id": 22,
+    "name": "Twilio",
+    "pages": [
+      {
+        "url": "https://www.twilio.com/docs/usage/api",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/usage/api",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://www.twilio.com/docs/iam/api-keys/key-resource-v1",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/iam/api-keys/key-resource-v1",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.twilio.com/docs/usage/api-security-reference-guide/secure-auth",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/usage/api-security-reference-guide/secure-auth",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.twilio.com/docs/usage/api-security-reference-guide/auth-anti-patterns",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/usage/api-security-reference-guide/auth-anti-patterns",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.twilio.com/docs/usage/webhooks/getting-started-twilio-webhooks",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/usage/webhooks/getting-started-twilio-webhooks",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 446861,
+    "corpus_sha": "ec7c52b86401",
+    "llms_txt": true,
+    "llms_url": "https://www.twilio.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/twilio"
+  },
+  {
+    "id": 23,
+    "name": "Zoho Cliq",
+    "pages": [
+      {
+        "url": "https://www.zoho.com/cliq/help/restapi/v2/",
+        "status": 200,
+        "final_url": "https://www.zoho.com/cliq/help/restapi/v2/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://www.zoho.com/cliq/pricing.html",
+        "status": 200,
+        "final_url": "https://www.zoho.com/cliq/pricing.html",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 349534,
+    "corpus_sha": "864684fd345c",
+    "llms_txt": true,
+    "llms_url": "https://www.zoho.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/zoho_cliq"
+  },
+  {
+    "id": 24,
+    "name": "Lark (Larksuite)",
+    "pages": [
+      {
+        "url": "https://open.larksuite.com/document/home/index",
+        "status": 200,
+        "final_url": "https://open.larksuite.com/document/home/index",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 6294,
+    "corpus_sha": "5a806adfe62c",
+    "llms_txt": true,
+    "llms_url": "https://open.larksuite.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/lark"
+  },
+  {
+    "id": 25,
+    "name": "Pumble",
+    "pages": [
+      {
+        "url": "https://pumble.com/help/integrations/add-pumble-apps/api-keys-integration/",
+        "status": 200,
+        "final_url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+        "status": 200,
+        "final_url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://pumble.com/help/es/integrations/automation-workflow-integrations/api-keys-integration/",
+        "status": 200,
+        "final_url": "https://pumble.com/help/es/integrations/automation-workflow-integrations/api-keys-integration/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://pumble.com/help/fr/integrations/automation-workflow-integrations/api-keys-integration/",
+        "status": 200,
+        "final_url": "https://pumble.com/help/fr/integrations/automation-workflow-integrations/api-keys-integration/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://pumble.com/help/pt/integrations/automation-workflow-integrations/api-keys-integration/",
+        "status": 200,
+        "final_url": "https://pumble.com/help/pt/integrations/automation-workflow-integrations/api-keys-integration/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 39921,
+    "corpus_sha": "406feaed7427",
+    "llms_txt": true,
+    "llms_url": "https://pumble.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/pumble"
+  },
+  {
+    "id": 26,
+    "name": "Discord",
+    "pages": [
+      {
+        "url": "https://discord.com/developers/docs/intro",
+        "status": 200,
+        "final_url": "https://docs.discord.com/developers/intro",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+        "status": 200,
+        "final_url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 179285,
+    "corpus_sha": "7f33ecc0b064",
+    "llms_txt": true,
+    "llms_url": "https://docs.discord.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/discord"
+  },
+  {
+    "id": 27,
+    "name": "Telegram",
+    "pages": [
+      {
+        "url": "https://core.telegram.org/bots/api",
+        "status": 200,
+        "final_url": "https://core.telegram.org/bots/api",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 529962,
+    "corpus_sha": "1df2bb2452e3",
+    "llms_txt": true,
+    "llms_url": "https://core.telegram.org/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/telegram"
+  },
+  {
+    "id": 28,
+    "name": "WhatsApp Business",
+    "pages": [
+      {
+        "url": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+        "status": 200,
+        "final_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 23832,
+    "corpus_sha": "b1d69426a5b9",
+    "llms_txt": true,
+    "llms_url": "https://developers.facebook.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/whatsapp"
+  },
+  {
+    "id": 29,
+    "name": "Aircall",
+    "pages": [
+      {
+        "url": "https://developer.aircall.io/api-references/",
+        "status": 200,
+        "final_url": "https://developers.aircall.io/api-references",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.aircall.io/images/api-references/authentication/oauth-e7de2c2f.png",
+        "status": 200,
+        "final_url": "https://developers.aircall.io/images/api-references/authentication/oauth-e7de2c2f.png",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 531082,
+    "corpus_sha": "e91f3535210b",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/aircall"
+  },
+  {
+    "id": 30,
+    "name": "Vonage",
+    "pages": [
+      {
+        "url": "https://developer.vonage.com/en/api",
+        "status": 200,
+        "final_url": "https://developer.vonage.com/en/api",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.vonage.com/api/pricing",
+        "status": 200,
+        "final_url": "https://developer.vonage.com/en/api/pricing",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 25113,
+    "corpus_sha": "d887517a7d9c",
+    "llms_txt": true,
+    "llms_url": "https://developer.vonage.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/vonage"
+  },
+  {
+    "id": 31,
+    "name": "Google Ads",
+    "pages": [
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/start",
+        "status": 200,
+        "final_url": "https://developers.google.com/google-ads/api/docs/get-started/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/api-policy/developer-token",
+        "status": 200,
+        "final_url": "https://developers.google.com/google-ads/api/docs/api-policy/developer-token",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+        "status": 200,
+        "final_url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+        "status": 200,
+        "final_url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/oauth/access-model",
+        "status": 200,
+        "final_url": "https://developers.google.com/google-ads/api/docs/oauth/access-model",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 105616,
+    "corpus_sha": "e2dc47d09b3f",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/googleads"
+  },
+  {
+    "id": 32,
+    "name": "Meta Ads",
+    "pages": [
+      {
+        "url": "https://developers.facebook.com/docs/marketing-apis",
+        "status": 200,
+        "final_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview/rate-limiting",
+        "status": 200,
+        "final_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview/rate-limiting",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authorization",
+        "status": 200,
+        "final_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authorization",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authentication",
+        "status": 200,
+        "final_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/quickstart/webhooks-integration",
+        "status": 200,
+        "final_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/quickstart/webhooks-integration",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 70663,
+    "corpus_sha": "84a60a4b6400",
+    "llms_txt": true,
+    "llms_url": "https://developers.facebook.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/metaads"
+  },
+  {
+    "id": 33,
+    "name": "LinkedIn Ads",
+    "pages": [
+      {
+        "url": "https://learn.microsoft.com/en-us/linkedin/marketing/",
+        "status": 200,
+        "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11",
+        "status": 200,
+        "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow?view=li-lms-2026-11&amp;toc=/linkedin/marketing/toc.json&amp;bc=/linkedin/breadcrumb/toc.json",
+        "status": 200,
+        "final_url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow?view=li-lms-2026-11&amp;toc=/linkedin/marketing/toc.json&amp;bc=/linkedin/breadcrumb/toc.json",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads/getting-started?view=li-lms-2026-11",
+        "status": 200,
+        "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads/getting-started?view=li-lms-2026-11",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads-reporting/getting-started?view=li-lms-2026-11",
+        "status": 200,
+        "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads-reporting/getting-started?view=li-lms-2026-11",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 63248,
+    "corpus_sha": "a3abe61dba7d",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/linkedin"
+  },
+  {
+    "id": 34,
+    "name": "GoHighLevel",
+    "pages": [
+      {
+        "url": "https://highlevel.stoplight.io/docs/integrations/",
+        "status": 200,
+        "final_url": "https://highlevel.stoplight.io/docs/integrations/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 0,
+    "corpus_sha": "e3b0c44298fc",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/gohighlevel"
+  },
+  {
+    "id": 35,
+    "name": "Mailchimp",
+    "pages": [
+      {
+        "url": "https://mailchimp.com/developer/marketing/api/",
+        "status": 200,
+        "final_url": "https://mailchimp.com/developer/marketing/api/root/list",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://mailchimp.com/help/about-legacy-pricing-plan/",
+        "status": 200,
+        "final_url": "https://mailchimp.com/help/about-legacy-pricing-plan/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://mailchimp.com/developer/marketing/api/authorized-apps/list",
+        "status": 200,
+        "final_url": "https://mailchimp.com/developer/marketing/api/authorized-apps/list",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://mailchimp.com/developer/marketing/api/authorized-apps/get",
+        "status": 200,
+        "final_url": "https://mailchimp.com/developer/marketing/api/authorized-apps/get",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://mailchimp.com/developer/integration-partner-program",
+        "status": 200,
+        "final_url": "https://mailchimp.com/developer/integration-partner-program",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 448061,
+    "corpus_sha": "fa54c57165eb",
+    "llms_txt": true,
+    "llms_url": "https://mailchimp.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/mailchimp"
+  },
+  {
+    "id": 36,
+    "name": "Klaviyo",
+    "pages": [
+      {
+        "url": "https://developers.klaviyo.com/en/reference/api_overview",
+        "status": 200,
+        "final_url": "https://developers.klaviyo.com/en/reference",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.klaviyo.com/en/docs/set_up_oauth",
+        "status": 200,
+        "final_url": "https://developers.klaviyo.com/en/docs/set_up_oauth",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+        "status": 200,
+        "final_url": "https://developers.klaviyo.com/en/docs/authenticate_",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.klaviyo.com/en/docs/rate_limits_and_error_handling",
+        "status": 200,
+        "final_url": "https://developers.klaviyo.com/en/docs/rate_limits_and_error_handling",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.klaviyo.com/en/reference/api-keys-beta",
+        "status": 200,
+        "final_url": "https://developers.klaviyo.com/en/reference/api-keys-beta",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 129729,
+    "corpus_sha": "e2c74f0f969a",
+    "llms_txt": true,
+    "llms_url": "https://developers.klaviyo.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/klaviyo"
+  },
+  {
+    "id": 37,
+    "name": "systeme.io",
+    "pages": [
+      {
+        "url": "https://developer.systeme.io/",
+        "status": 200,
+        "final_url": "https://developer.systeme.io/reference/api",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.systeme.io/reference/api_paymentprice-plans_get_collection",
+        "status": 200,
+        "final_url": "https://developer.systeme.io/reference/api_paymentprice-plans_get_collection",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.systeme.io/reference/api_paymentprice-plans_post",
+        "status": 200,
+        "final_url": "https://developer.systeme.io/reference/api_paymentprice-plans_post",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.systeme.io/reference/api_paymentprice-plans_id_get",
+        "status": 200,
+        "final_url": "https://developer.systeme.io/reference/api_paymentprice-plans_id_get",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.systeme.io/reference/api_paymentprice-plans_id_delete",
+        "status": 200,
+        "final_url": "https://developer.systeme.io/reference/api_paymentprice-plans_id_delete",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 82044,
+    "corpus_sha": "e0a0cabe6a96",
+    "llms_txt": true,
+    "llms_url": "https://developer.systeme.io/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/systeme_io"
+  },
+  {
+    "id": 38,
+    "name": "Pinterest",
+    "pages": [
+      {
+        "url": "https://developers.pinterest.com/docs/api/v5/",
+        "status": 200,
+        "final_url": "https://developers.pinterest.com/docs/api/v5/introduction/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 10157,
+    "corpus_sha": "1a399e39c76a",
+    "llms_txt": true,
+    "llms_url": "https://developers.pinterest.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/pinterest"
+  },
+  {
+    "id": 39,
+    "name": "Threads (Meta)",
+    "pages": [
+      {
+        "url": "https://developers.facebook.com/docs/threads",
+        "status": 200,
+        "final_url": "https://developers.facebook.com/documentation/threads",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 8320,
+    "corpus_sha": "ef6c003ded10",
+    "llms_txt": true,
+    "llms_url": "https://developers.facebook.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/threads"
+  },
+  {
+    "id": 40,
+    "name": "SendGrid",
+    "pages": [
+      {
+        "url": "https://www.twilio.com/docs/sendgrid/api-reference",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/sendgrid/api-reference",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authorization",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authorization",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/rate-limits",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/rate-limits",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.twilio.com/docs/sendgrid/api-reference/domain-authentication",
+        "status": 200,
+        "final_url": "https://www.twilio.com/docs/sendgrid/api-reference/domain-authentication",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 480598,
+    "corpus_sha": "e49d45ca5be4",
+    "llms_txt": true,
+    "llms_url": "https://www.twilio.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/sendgrid"
+  },
+  {
+    "id": 41,
+    "name": "Shopify",
+    "pages": [
+      {
+        "url": "https://shopify.dev/docs/api",
+        "status": 200,
+        "final_url": "https://shopify.dev/docs/api",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://shopify.dev/docs/api/usage/authentication",
+        "status": 200,
+        "final_url": "https://shopify.dev/docs/api/usage/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://shopify.dev/docs/api/usage/access-scopes",
+        "status": 200,
+        "final_url": "https://shopify.dev/docs/api/usage/access-scopes",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://shopify.dev/docs/api/shopify-mcp",
+        "status": 200,
+        "final_url": "https://shopify.dev/docs/api/shopify-mcp",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://shopify.dev/docs/api/web-mcp",
+        "status": 200,
+        "final_url": "https://shopify.dev/docs/api/web-mcp",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 57946,
+    "corpus_sha": "32bb3cf6961a",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/shopify"
+  },
+  {
+    "id": 42,
+    "name": "WooCommerce",
+    "pages": [
+      {
+        "url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+        "status": 200,
+        "final_url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 511581,
+    "corpus_sha": "ea9843e50362",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/woocommerce"
+  },
+  {
+    "id": 43,
+    "name": "BigCommerce",
+    "pages": [
+      {
+        "url": "https://developer.bigcommerce.com/docs/start",
+        "status": 200,
+        "final_url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.bigcommerce.com/developer/docs/storefront/getting-started",
+        "status": 200,
+        "final_url": "https://docs.bigcommerce.com/developer/docs/storefront/getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.bigcommerce.com/developer/docs/integrations/getting-started",
+        "status": 200,
+        "final_url": "https://docs.bigcommerce.com/developer/docs/integrations/getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.bigcommerce.com/developer/docs/admin/getting-started",
+        "status": 200,
+        "final_url": "https://docs.bigcommerce.com/developer/docs/admin/getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started",
+        "status": 200,
+        "final_url": "https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/overview",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 81691,
+    "corpus_sha": "7eb3c7232ecb",
+    "llms_txt": true,
+    "llms_url": "https://docs.bigcommerce.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/bigcommerce"
+  },
+  {
+    "id": 44,
+    "name": "Salesforce Commerce Cloud",
+    "pages": [
+      {
+        "url": "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+        "status": 200,
+        "final_url": "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 750,
+    "corpus_sha": "961cdff26f62",
+    "llms_txt": true,
+    "llms_url": "https://developer.salesforce.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/salesforce_commerce"
+  },
+  {
+    "id": 45,
+    "name": "Magento (Adobe Commerce)",
+    "pages": [
+      {
+        "url": "https://developer.adobe.com/commerce/webapi/",
+        "status": 200,
+        "final_url": "https://developer.adobe.com/commerce/webapi/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 1433,
+    "corpus_sha": "970463c2fea0",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/magento"
+  },
+  {
+    "id": 46,
+    "name": "Squarespace",
+    "pages": [
+      {
+        "url": "https://developers.squarespace.com/commerce-apis/overview",
+        "status": 200,
+        "final_url": "https://developers.squarespace.com/commerce-apis/overview",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.squarespace.com/mcp/overview",
+        "status": 200,
+        "final_url": "https://developers.squarespace.com/mcp/overview",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.squarespace.com/changes/self-service-oauth-credential-management",
+        "status": 200,
+        "final_url": "https://developers.squarespace.com/changes/self-service-oauth-credential-management",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+        "status": 200,
+        "final_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.squarespace.com/commerce-apis/oauth",
+        "status": 200,
+        "final_url": "https://developers.squarespace.com/commerce-apis/oauth",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 23757,
+    "corpus_sha": "a15f053589ee",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/squarespace"
+  },
+  {
+    "id": 47,
+    "name": "Ecwid",
+    "pages": [
+      {
+        "url": "https://api-docs.ecwid.com/docs/get-started",
+        "status": 200,
+        "final_url": "https://docs.ecwid.com/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 70685,
+    "corpus_sha": "48567f504fed",
+    "llms_txt": true,
+    "llms_url": "https://docs.ecwid.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/ecwid"
+  },
+  {
+    "id": 48,
+    "name": "Gumroad",
+    "pages": [
+      {
+        "url": "https://gumroad.com/api",
+        "status": 200,
+        "final_url": "https://gumroad.com/api",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 2303,
+    "corpus_sha": "7c3f23629f42",
+    "llms_txt": true,
+    "llms_url": "https://gumroad.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/gumroad"
+  },
+  {
+    "id": 49,
+    "name": "Amazon Selling Partner",
+    "pages": [
+      {
+        "url": "https://developer-docs.amazon.com/sp-api/",
+        "status": 200,
+        "final_url": "https://developer-docs.amazon/sp-api/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer-docs.amazon/sp-api/docs/what-is-the-selling-partner-api",
+        "status": 200,
+        "final_url": "https://developer-docs.amazon/sp-api/docs/what-is-the-selling-partner-api",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer-docs.amazon/sp-api/docs/selling-partner-api-onboarding-overview",
+        "status": 200,
+        "final_url": "https://developer-docs.amazon/sp-api/docs/selling-partner-api-onboarding-overview",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer-docs.amazon/sp-api/docs/authorizing-selling-partner-api-applications",
+        "status": 200,
+        "final_url": "https://developer-docs.amazon/sp-api/docs/authorizing-selling-partner-api-applications",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer-docs.amazon/sp-api/docs/reauthorize-applications",
+        "status": 200,
+        "final_url": "https://developer-docs.amazon/sp-api/docs/reauthorize-applications",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 313779,
+    "corpus_sha": "50e45cf13959",
+    "llms_txt": true,
+    "llms_url": "https://developer-docs.amazon/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/amazon_sp"
+  },
+  {
+    "id": 50,
+    "name": "fanbasis",
+    "pages": [
+      {
+        "url": "https://www.fanbasis.com/",
+        "status": 200,
+        "final_url": "https://commas.com/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 6582,
+    "corpus_sha": "28b465bbe37d",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/fanbasis"
+  },
+  {
+    "id": 51,
+    "name": "DataForSEO",
+    "pages": [
+      {
+        "url": "https://docs.dataforseo.com/v3/",
+        "status": 200,
+        "final_url": "https://docs.dataforseo.com/v3/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.dataforseo.com/v3/auth/",
+        "status": 200,
+        "final_url": "https://docs.dataforseo.com/v3/auth/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 33478,
+    "corpus_sha": "aa51d5b4fd74",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/dataforseo"
+  },
+  {
+    "id": 52,
+    "name": "SE Ranking",
+    "pages": [
+      {
+        "url": "https://seranking.com/api.html",
+        "status": 200,
+        "final_url": "https://seranking.com/api.html",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://seranking.com/api-pricing.html",
+        "status": 200,
+        "final_url": "https://seranking.com/api-pricing.html",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://seranking.com/mcp.html",
+        "status": 200,
+        "final_url": "https://seranking.com/mcp.html",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://seranking.com/api/rate-limits/",
+        "status": 200,
+        "final_url": "https://seranking.com/api/rate-limits/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://seranking.com/api/integrations/mcp/",
+        "status": 200,
+        "final_url": "https://seranking.com/api/integrations/mcp/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 74666,
+    "corpus_sha": "7b7c7f356851",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/se_ranking"
+  },
+  {
+    "id": 53,
+    "name": "Ahrefs",
+    "pages": [
+      {
+        "url": "https://docs.ahrefs.com/docs/api/reference/introduction",
+        "status": 200,
+        "final_url": "https://docs.ahrefs.com/en/api/docs/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+        "status": 200,
+        "final_url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management",
+        "status": 200,
+        "final_url": "https://docs.ahrefs.com/en/api/docs/api-keys-creation-and-management",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 21322,
+    "corpus_sha": "0e91f30b3ff7",
+    "llms_txt": true,
+    "llms_url": "https://docs.ahrefs.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/ahrefs"
+  },
+  {
+    "id": 54,
+    "name": "MrScraper",
+    "pages": [
+      {
+        "url": "https://docs.mrscraper.com/",
+        "status": 200,
+        "final_url": "https://docs.mrscraper.com/docs/getting-started/overview",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.mrscraper.com/docs/getting-started/overview",
+        "status": 200,
+        "final_url": "https://docs.mrscraper.com/docs/getting-started/overview",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.mrscraper.com/docs/getting-started/quickstart",
+        "status": 200,
+        "final_url": "https://docs.mrscraper.com/docs/getting-started/quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.mrscraper.com/docs/getting-started/web-search",
+        "status": 200,
+        "final_url": "https://docs.mrscraper.com/docs/getting-started/web-search",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.mrscraper.com/docs/getting-started/scraper-api",
+        "status": 200,
+        "final_url": "https://docs.mrscraper.com/docs/getting-started/scraper-api",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 71030,
+    "corpus_sha": "57683ab5f20f",
+    "llms_txt": true,
+    "llms_url": "https://docs.mrscraper.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/mrscraper"
+  },
+  {
+    "id": 55,
+    "name": "Apify",
+    "pages": [
+      {
+        "url": "https://docs.apify.com/api/v2",
+        "status": 200,
+        "final_url": "https://docs.apify.com/api/v2",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 53339,
+    "corpus_sha": "64f9251e2c5e",
+    "llms_txt": true,
+    "llms_url": "https://docs.apify.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/apify"
+  },
+  {
+    "id": 56,
+    "name": "Firecrawl",
+    "pages": [
+      {
+        "url": "https://docs.firecrawl.dev/introduction",
+        "status": 200,
+        "final_url": "https://docs.firecrawl.dev/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.firecrawl.dev/quickstarts/claude-code",
+        "status": 200,
+        "final_url": "https://docs.firecrawl.dev/quickstarts/claude-code",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.firecrawl.dev/quickstarts/claude-desktop",
+        "status": 200,
+        "final_url": "https://docs.firecrawl.dev/quickstarts/claude-desktop",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.firecrawl.dev/quickstarts/cursor",
+        "status": 200,
+        "final_url": "https://docs.firecrawl.dev/quickstarts/cursor",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.firecrawl.dev/quickstarts/grok-bot",
+        "status": 200,
+        "final_url": "https://docs.firecrawl.dev/quickstarts/grok-bot",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 477571,
+    "corpus_sha": "ec4296f0873a",
+    "llms_txt": true,
+    "llms_url": "https://docs.firecrawl.dev/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/firecrawl"
+  },
+  {
+    "id": 57,
+    "name": "Bright Data",
+    "pages": [
+      {
+        "url": "https://docs.brightdata.com/introduction",
+        "status": 200,
+        "final_url": "https://docs.brightdata.com/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.brightdata.com/api-reference/authentication",
+        "status": 200,
+        "final_url": "https://docs.brightdata.com/api-reference/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.brightdata.com/quickstart",
+        "status": 200,
+        "final_url": "https://docs.brightdata.com/quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.brightdata.com/quickstart-coding-agent",
+        "status": 200,
+        "final_url": "https://docs.brightdata.com/quickstart-coding-agent",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.brightdata.com/products/mcp-server/overview",
+        "status": 200,
+        "final_url": "https://docs.brightdata.com/products/mcp-server/overview",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 562533,
+    "corpus_sha": "479b3d581586",
+    "llms_txt": true,
+    "llms_url": "https://docs.brightdata.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/brightdata"
+  },
+  {
+    "id": 58,
+    "name": "Sherlock",
+    "pages": [
+      {
+        "url": "https://github.com/sherlock-project/sherlock",
+        "status": 200,
+        "final_url": "https://github.com/sherlock-project/sherlock",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://github.com/partners",
+        "status": 200,
+        "final_url": "https://github.com/partners",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://github.com/pricing",
+        "status": 200,
+        "final_url": "https://github.com/pricing",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 60299,
+    "corpus_sha": "7ea73d85d702",
+    "llms_txt": true,
+    "llms_url": "https://github.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/sherlock"
+  },
+  {
+    "id": 59,
+    "name": "Waterfall.io",
+    "pages": [
+      {
+        "url": "https://waterfall.io/",
+        "status": 200,
+        "final_url": "https://www.waterfall.io/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 13028,
+    "corpus_sha": "6aa1697ee46f",
+    "llms_txt": true,
+    "llms_url": "https://www.waterfall.io/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/waterfall"
+  },
+  {
+    "id": 60,
+    "name": "Clay",
+    "pages": [
+      {
+        "url": "https://www.clay.com/university",
+        "status": 200,
+        "final_url": "https://university.clay.com/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://university.clay.com/courses/clay-mcps-for-reps",
+        "status": 200,
+        "final_url": "https://university.clay.com/courses/clay-mcps-for-reps",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://university.clay.com/courses/clay-mcp-for-ops",
+        "status": 200,
+        "final_url": "https://university.clay.com/courses/clay-mcp-for-ops",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://university.clay.com/docs-topics/getting-started",
+        "status": 200,
+        "final_url": "https://university.clay.com/docs-topics/getting-started",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 42891,
+    "corpus_sha": "f44807da905f",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/clay"
+  },
+  {
+    "id": 61,
+    "name": "GitHub",
+    "pages": [
+      {
+        "url": "https://docs.github.com/en/rest",
+        "status": 200,
+        "final_url": "https://docs.github.com/en/rest",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.github.com/en/rest/quickstart",
+        "status": 200,
+        "final_url": "https://docs.github.com/en/rest/quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api",
+        "status": 200,
+        "final_url": "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+        "status": 200,
+        "final_url": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+        "status": 200,
+        "final_url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 126647,
+    "corpus_sha": "afd0d03f6ff8",
+    "llms_txt": true,
+    "llms_url": "https://docs.github.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/github"
+  },
+  {
+    "id": 62,
+    "name": "Vercel",
+    "pages": [
+      {
+        "url": "https://vercel.com/docs/rest-api",
+        "status": 200,
+        "final_url": "https://vercel.com/docs/rest-api",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://vercel.com/docs/mcp",
+        "status": 200,
+        "final_url": "https://vercel.com/docs/mcp",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://vercel.com/docs/getting-started-with-vercel",
+        "status": 200,
+        "final_url": "https://vercel.com/docs/getting-started-with-vercel",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://vercel.com/docs/rest-api/getting-started",
+        "status": 200,
+        "final_url": "https://vercel.com/docs/rest-api/getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://vercel.com/account/tokens",
+        "status": 200,
+        "final_url": "https://vercel.com/login?next=%2Faccount%2Fsettings%2Ftokens",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 49539,
+    "corpus_sha": "a33f5755f441",
+    "llms_txt": true,
+    "llms_url": "https://vercel.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/vercel"
+  },
+  {
+    "id": 63,
+    "name": "Netlify",
+    "pages": [
+      {
+        "url": "https://docs.netlify.com/api/get-started/",
+        "status": 200,
+        "final_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work-for-enterprise-plans",
+        "status": 200,
+        "final_url": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work-for-enterprise-plans/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.netlify.com/manage/security/secure-netlify-access/configure-team-saml-sso",
+        "status": 200,
+        "final_url": "https://docs.netlify.com/manage/security/secure-netlify-access/configure-team-saml-sso/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 82000,
+    "corpus_sha": "5d204dcd4c63",
+    "llms_txt": true,
+    "llms_url": "https://docs.netlify.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/netlify"
+  },
+  {
+    "id": 64,
+    "name": "Cloudflare",
+    "pages": [
+      {
+        "url": "https://developers.cloudflare.com/api/",
+        "status": 200,
+        "final_url": "https://developers.cloudflare.com/api/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens",
+        "status": 200,
+        "final_url": "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/list",
+        "status": 200,
+        "final_url": "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/list/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/get",
+        "status": 200,
+        "final_url": "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/get/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/create",
+        "status": 200,
+        "final_url": "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/create/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 672521,
+    "corpus_sha": "6929e03bfe8b",
+    "llms_txt": true,
+    "llms_url": "https://developers.cloudflare.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/cloudflare"
+  },
+  {
+    "id": 65,
+    "name": "Supabase",
+    "pages": [
+      {
+        "url": "https://supabase.com/docs/reference/api/introduction",
+        "status": 200,
+        "final_url": "https://supabase.com/docs/reference/api/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://supabase.com/docs/guides/getting-started",
+        "status": 200,
+        "final_url": "https://supabase.com/docs/guides/getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://supabase.com/docs/guides/auth",
+        "status": 200,
+        "final_url": "https://supabase.com/docs/guides/auth",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://supabase.com/docs/reference/api/v1-get-auth-service-config",
+        "status": 200,
+        "final_url": "https://supabase.com/docs/reference/api/v1-get-auth-service-config",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://supabase.com/docs/reference/api/v1-update-auth-service-config",
+        "status": 200,
+        "final_url": "https://supabase.com/docs/reference/api/v1-update-auth-service-config",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 151621,
+    "corpus_sha": "58be33c10914",
+    "llms_txt": true,
+    "llms_url": "https://supabase.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/supabase"
+  },
+  {
+    "id": 66,
+    "name": "Neo4j",
+    "pages": [
+      {
+        "url": "https://neo4j.com/docs/query-api/current/",
+        "status": 200,
+        "final_url": "https://neo4j.com/docs/query-api/current/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+        "status": 200,
+        "final_url": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://neo4j.com/docs/getting-started/current/",
+        "status": 200,
+        "final_url": "https://neo4j.com/docs/getting-started/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://neo4j.com/docs/getting-started/cypher-intro/",
+        "status": 200,
+        "final_url": "https://neo4j.com/docs/getting-started/cypher/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://neo4j.com/pricing/",
+        "status": 200,
+        "final_url": "https://neo4j.com/pricing/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 89397,
+    "corpus_sha": "4c58ab7fd263",
+    "llms_txt": true,
+    "llms_url": "https://neo4j.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/neo4j"
+  },
+  {
+    "id": 67,
+    "name": "Snowflake",
+    "pages": [
+      {
+        "url": "https://docs.snowflake.com/en/developer-guide/sql-api/index",
+        "status": 200,
+        "final_url": "https://docs.snowflake.com/en/developer-guide/sql-api/index",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.snowflake.com/en/user-guide-getting-started",
+        "status": 200,
+        "final_url": "https://docs.snowflake.com/en/user-guide-getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.snowflake.com/developer-guide/sql-api/authenticating",
+        "status": 200,
+        "final_url": "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 33678,
+    "corpus_sha": "df9ce5033b3d",
+    "llms_txt": true,
+    "llms_url": "https://docs.snowflake.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/snowflake"
+  },
+  {
+    "id": 68,
+    "name": "MongoDB Atlas",
+    "pages": [
+      {
+        "url": "https://www.mongodb.com/docs/atlas/api/",
+        "status": 200,
+        "final_url": "https://www.mongodb.com/docs/atlas/api/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://www.mongodb.com/company/partners",
+        "status": 200,
+        "final_url": "https://www.mongodb.com/company/partners",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.mongodb.com/pricing",
+        "status": 200,
+        "final_url": "https://www.mongodb.com/pricing",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.mongodb.com/docs/atlas/cli/current/atlas-cli-getting-started/",
+        "status": 200,
+        "final_url": "https://www.mongodb.com/docs/atlas/cli/current/atlas-cli-getting-started/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.mongodb.com/docs/atlas/access/manage-org-users/",
+        "status": 200,
+        "final_url": "https://www.mongodb.com/docs/atlas/access/manage-org-users/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 94647,
+    "corpus_sha": "ea7c1144e31a",
+    "llms_txt": true,
+    "llms_url": "https://www.mongodb.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/mongodb"
+  },
+  {
+    "id": 69,
+    "name": "Datadog",
+    "pages": [
+      {
+        "url": "https://docs.datadoghq.com/api/latest/",
+        "status": 200,
+        "final_url": "https://docs.datadoghq.com/api/latest/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.datadoghq.com/api/latest/rate-limits/",
+        "status": 200,
+        "final_url": "https://docs.datadoghq.com/api/latest/rate-limits/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.datadoghq.com/api/latest/authentication/",
+        "status": 200,
+        "final_url": "https://docs.datadoghq.com/api/latest/authentication/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.datadoghq.com/api/latest/authn-mappings/",
+        "status": 200,
+        "final_url": "https://docs.datadoghq.com/api/latest/authn-mappings/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.datadoghq.com/api/latest/cloud-authentication/",
+        "status": 200,
+        "final_url": "https://docs.datadoghq.com/api/latest/cloud-authentication/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 119908,
+    "corpus_sha": "09cf6445d24a",
+    "llms_txt": true,
+    "llms_url": "https://docs.datadoghq.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/datadog"
+  },
+  {
+    "id": 70,
+    "name": "Sentry",
+    "pages": [
+      {
+        "url": "https://docs.sentry.io/api/",
+        "status": 200,
+        "final_url": "https://docs.sentry.io/api/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.sentry.io/api/auth/",
+        "status": 200,
+        "final_url": "https://docs.sentry.io/api/auth/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.sentry.io/api/ratelimits/",
+        "status": 200,
+        "final_url": "https://docs.sentry.io/api/ratelimits/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.sentry.io/api/guides/create-auth-token/",
+        "status": 200,
+        "final_url": "https://docs.sentry.io/api/guides/create-auth-token/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 55080,
+    "corpus_sha": "5d38d779aeed",
+    "llms_txt": true,
+    "llms_url": "https://docs.sentry.io/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/sentry"
+  },
+  {
+    "id": 71,
+    "name": "Notion",
+    "pages": [
+      {
+        "url": "https://developers.notion.com/reference/intro",
+        "status": 200,
+        "final_url": "https://developers.notion.com/reference/intro",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.notion.com/_mintlify/custom/notion-demo/f3af24179eebc764/mcp-section-label.js",
+        "status": 200,
+        "final_url": "https://developers.notion.com/_mintlify/custom/notion-demo/f3af24179eebc764/mcp-section-label.js",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.notion.com/_mintlify/custom/notion-demo/96b92b5a9cb7e11c/mcp-tool-section-redirects.js",
+        "status": 200,
+        "final_url": "https://developers.notion.com/_mintlify/custom/notion-demo/96b92b5a9cb7e11c/mcp-tool-section-redirects.js",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.notion.com/reference/authentication",
+        "status": 200,
+        "final_url": "https://developers.notion.com/reference/authentication",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 168027,
+    "corpus_sha": "455502e355b7",
+    "llms_txt": true,
+    "llms_url": "https://developers.notion.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/notion"
+  },
+  {
+    "id": 72,
+    "name": "Airtable",
+    "pages": [
+      {
+        "url": "https://airtable.com/developers/web/api/introduction",
+        "status": 200,
+        "final_url": "https://airtable.com/developers/web/api/introduction",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 163,
+    "corpus_sha": "7e4d4e00d802",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/airtable"
+  },
+  {
+    "id": 73,
+    "name": "Linear",
+    "pages": [
+      {
+        "url": "https://linear.app/developers/graphql",
+        "status": 200,
+        "final_url": "https://linear.app/developers/graphql",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://linear.app/developers/rate-limiting",
+        "status": 200,
+        "final_url": "https://linear.app/developers/rate-limiting",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://linear.app/developers/oauth-2-0-authentication",
+        "status": 200,
+        "final_url": "https://linear.app/developers/oauth-2-0-authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://linear.app/developers/oauth-actor-authorization",
+        "status": 200,
+        "final_url": "https://linear.app/developers/oauth-actor-authorization",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://linear.app/developers/oauth-app-manifests",
+        "status": 200,
+        "final_url": "https://linear.app/developers/oauth-app-manifests",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 74450,
+    "corpus_sha": "da7df76a28cb",
+    "llms_txt": true,
+    "llms_url": "https://linear.app/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/linear"
+  },
+  {
+    "id": 74,
+    "name": "Jira",
+    "pages": [
+      {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+        "status": 200,
+        "final_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/scopes-for-oauth-2-3LO-and-forge-apps/",
+        "status": 200,
+        "final_url": "https://developer.atlassian.com/cloud/jira/platform/scopes-for-oauth-2-3LO-and-forge-apps/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+        "status": 200,
+        "final_url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+        "status": 200,
+        "final_url": "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 72412,
+    "corpus_sha": "530295e513f4",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/jira"
+  },
+  {
+    "id": 75,
+    "name": "Asana",
+    "pages": [
+      {
+        "url": "https://developers.asana.com/docs/overview",
+        "status": 200,
+        "final_url": "https://developers.asana.com/docs/overview",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.asana.com/docs/authentication",
+        "status": 200,
+        "final_url": "https://developers.asana.com/docs/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.asana.com/docs/personal-access-token",
+        "status": 200,
+        "final_url": "https://developers.asana.com/docs/personal-access-token",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.asana.com/docs/oauth",
+        "status": 200,
+        "final_url": "https://developers.asana.com/docs/oauth",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.asana.com/docs/getting-started-with-asana-oauth",
+        "status": 200,
+        "final_url": "https://developers.asana.com/docs/getting-started-with-asana-oauth",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 128676,
+    "corpus_sha": "704d9b8436ac",
+    "llms_txt": true,
+    "llms_url": "https://developers.asana.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/asana"
+  },
+  {
+    "id": 76,
+    "name": "Monday.com",
+    "pages": [
+      {
+        "url": "https://developer.monday.com/api-reference/docs",
+        "status": 200,
+        "final_url": "https://developer.monday.com/api-reference/docs/basics",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.monday.com/api-reference/docs/authentication",
+        "status": 200,
+        "final_url": "https://developer.monday.com/api-reference/docs/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.monday.com/api-reference/docs/rate-limits",
+        "status": 200,
+        "final_url": "https://developer.monday.com/api-reference/docs/rate-limits",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.monday.com/api-reference/docs/mondaycom-mcp",
+        "status": 200,
+        "final_url": "https://developer.monday.com/api-reference/docs/mondaycom-mcp",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.monday.com/api-reference/docs/compatible-mcp-clients",
+        "status": 200,
+        "final_url": "https://developer.monday.com/api-reference/docs/compatible-mcp-clients",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 125981,
+    "corpus_sha": "c216866a238e",
+    "llms_txt": true,
+    "llms_url": "https://developer.monday.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/monday"
+  },
+  {
+    "id": 77,
+    "name": "ClickUp",
+    "pages": [
+      {
+        "url": "https://developer.clickup.com/docs/Getting%20Started",
+        "status": 200,
+        "final_url": "https://developer.clickup.com/docs/Getting%20Started",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.clickup.com/docs/authentication",
+        "status": 200,
+        "final_url": "https://developer.clickup.com/docs/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.clickup.com/docs/rate-limits",
+        "status": 200,
+        "final_url": "https://developer.clickup.com/docs/rate-limits",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+        "status": 200,
+        "final_url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server-1",
+        "status": 200,
+        "final_url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server-1",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 60063,
+    "corpus_sha": "c9c66dbe4119",
+    "llms_txt": true,
+    "llms_url": "https://developer.clickup.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/clickup"
+  },
+  {
+    "id": 78,
+    "name": "Coda",
+    "pages": [
+      {
+        "url": "https://coda.io/developers/apis/v1",
+        "status": 200,
+        "final_url": "https://docs.superhuman.com/developers/apis/v1",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.superhuman.com/resources/guides/getting_started_with_coda_mcp",
+        "status": 200,
+        "final_url": "https://coda.io/resources/guides/getting_started_with_coda_mcp",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.superhuman.com/@oleg/getting-started-guide-coda-api",
+        "status": 404,
+        "final_url": "https://docs.superhuman.com/@oleg/getting-started-guide-coda-api",
+        "error": "HTTP 404",
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 152030,
+    "corpus_sha": "67f475ef5499",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/coda"
+  },
+  {
+    "id": 79,
+    "name": "Smartsheet",
+    "pages": [
+      {
+        "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+        "status": 200,
+        "final_url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+        "status": 200,
+        "final_url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.smartsheet.com/api/smartsheet/guides/getting-started",
+        "status": 200,
+        "final_url": "https://developers.smartsheet.com/api/smartsheet/guides/getting-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.smartsheet.com/api/smartsheet/openapi/tokens",
+        "status": 200,
+        "final_url": "https://developers.smartsheet.com/api/smartsheet/openapi/tokens",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 24592,
+    "corpus_sha": "0f2a5af77d9f",
+    "llms_txt": true,
+    "llms_url": "https://developers.smartsheet.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/smartsheet"
+  },
+  {
+    "id": 80,
+    "name": "Harvest",
+    "pages": [
+      {
+        "url": "https://help.getharvest.com/api-v2/",
+        "status": 200,
+        "final_url": "https://help.getharvest.com/api-v2/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://help.getharvest.com/api-v2/authentication-api",
+        "status": 200,
+        "final_url": "https://help.getharvest.com/api-v2/authentication-api/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+        "status": 200,
+        "final_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 12124,
+    "corpus_sha": "9f25573dd185",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/harvest"
+  },
+  {
+    "id": 81,
+    "name": "Stripe",
+    "pages": [
+      {
+        "url": "https://docs.stripe.com/api",
+        "status": 200,
+        "final_url": "https://docs.stripe.com/api",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.stripe.com/api/authentication",
+        "status": 200,
+        "final_url": "https://docs.stripe.com/api/authentication",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.stripe.com/api/v2/core/account-tokens",
+        "status": 200,
+        "final_url": "https://docs.stripe.com/api/v2/core/account-tokens",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.stripe.com/api/v2/core/person-tokens",
+        "status": 200,
+        "final_url": "https://docs.stripe.com/api/v2/core/person-tokens",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.stripe.com/api/three-d-secure/authentication",
+        "status": 200,
+        "final_url": "https://docs.stripe.com/api/three-d-secure/authentication",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 147909,
+    "corpus_sha": "a382ef3e1464",
+    "llms_txt": true,
+    "llms_url": "https://docs.stripe.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/stripe"
+  },
+  {
+    "id": 82,
+    "name": "Plaid",
+    "pages": [
+      {
+        "url": "https://plaid.com/docs/api/",
+        "status": 200,
+        "final_url": "https://plaid.com/docs/api/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://plaid.com/docs/api/products/auth/",
+        "status": 200,
+        "final_url": "https://plaid.com/docs/api/products/auth/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://plaid.com/docs/api/oauth/",
+        "status": 200,
+        "final_url": "https://plaid.com/docs/api/oauth/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://plaid.com/docs/api/processor-partners/",
+        "status": 200,
+        "final_url": "https://plaid.com/docs/api/processor-partners/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://plaid.com/docs/api/partner/",
+        "status": 200,
+        "final_url": "https://plaid.com/docs/api/partner/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 862547,
+    "corpus_sha": "de4265a733dd",
+    "llms_txt": true,
+    "llms_url": "https://plaid.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/plaid"
+  },
+  {
+    "id": 83,
+    "name": "Binance",
+    "pages": [
+      {
+        "url": "https://developers.binance.com/docs/binance-spot-api-docs/README",
+        "status": 0,
+        "final_url": "https://developers.binance.com/docs/binance-spot-api-docs/README",
+        "error": "URLError: <urlopen error timed out>",
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 0,
+    "corpus_chars": 0,
+    "corpus_sha": "e3b0c44298fc",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/binance"
+  },
+  {
+    "id": 84,
+    "name": "Paygent Connect",
+    "pages": [
+      {
+        "url": "https://secure.nmi.com/merchants/resources/integration/integration_portal.php",
+        "status": 200,
+        "final_url": "https://secure.nmi.com/merchants/resources/integration/integration_portal.php",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 674353,
+    "corpus_sha": "e030eed5d128",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/paygent"
+  },
+  {
+    "id": 85,
+    "name": "iPayX",
+    "pages": [
+      {
+        "url": "https://ipayx.ai/docs",
+        "status": 200,
+        "final_url": "https://www.ipayx.ai/docs",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://www.ipayx.ai/pricing",
+        "status": 200,
+        "final_url": "https://www.ipayx.ai/pricing",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://www.ipayx.ai/partners",
+        "status": 200,
+        "final_url": "https://www.ipayx.ai/partners",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 3982,
+    "corpus_sha": "49a379231a9f",
+    "llms_txt": true,
+    "llms_url": "https://www.ipayx.ai/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/ipayx"
+  },
+  {
+    "id": 86,
+    "name": "QuickBooks",
+    "pages": [
+      {
+        "url": "https://developer.intuit.com/app/developer/qbo/docs/get-started",
+        "status": 200,
+        "final_url": "https://developer.intuit.com/app/developer/qbo/docs/get-started",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 166193,
+    "corpus_sha": "e025ef1ea468",
+    "llms_txt": true,
+    "llms_url": "https://developer.intuit.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/quickbooks"
+  },
+  {
+    "id": 87,
+    "name": "Xero",
+    "pages": [
+      {
+        "url": "https://developer.xero.com/documentation/getting-started-guide/",
+        "status": 200,
+        "final_url": "https://developer.xero.com/documentation/getting-started-guide/",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 38,
+    "corpus_sha": "aa9d180f71f3",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/xero"
+  },
+  {
+    "id": 88,
+    "name": "Brex",
+    "pages": [
+      {
+        "url": "https://developer.brex.com/",
+        "status": 200,
+        "final_url": "https://developer.brex.com/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developer.brex.com/guides/quickstart",
+        "status": 200,
+        "final_url": "https://developer.brex.com/guides/quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.brex.com/_auth/idp-login?idpId=oidc&amp;localePrefix=&amp;redirectTo=",
+        "status": 200,
+        "final_url": "https://auth.cloud.redocly.com/login?response_type=code&redirect_uri=https%3A%2F%2Fdeveloper.brex.com%2F_auth%2Foidc&scope=openid+email&state=eyJzdGF0ZSI6IjU1YzMxZTVkLTNmYWUtNGYxNC05M2ZiLTFjMmY4ODQ5MjVhMSIsImlkcElkIjoib2lkYyIsInJlZGlyZWN0VXJpIjoiaHR0cHM6Ly9kZXZlbG9wZXIuYnJleC5jb20vX2F1dGgvb2lkYyIsInJlZGlyZWN0VG8iOm51bGwsInNvdXJjZSI6InBvcnRhbCJ9&client_id=d9fdd82c-55ba-4208-afd8-b68a34fb2262&prompt=login&login_hint=org_01k3d007es6cmwfsv7xvbjqbsd&login_type=REDOCLY&exp=1795766684&ba_iat=1795766084670&ba_param=ba_iat&ba_param=ba_param&ba_param=client_id&ba_param=exp&ba_param=login_hint&ba_param=login_type&ba_param=prompt&ba_param=redirect_uri&ba_param=response_type&ba_param=scope&ba_param=state&sig=AA1rAMp7lQI3AhY2GsV%2FXJN8Tl0MnqIyJCP%2BtmL6i3Q%3D",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developer.brex.com/docs/mcp",
+        "status": 200,
+        "final_url": "https://developer.brex.com/docs/mcp",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 18906,
+    "corpus_sha": "33dec08dca11",
+    "llms_txt": true,
+    "llms_url": "https://developer.brex.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/brex"
+  },
+  {
+    "id": 89,
+    "name": "Ramp",
+    "pages": [
+      {
+        "url": "https://docs.ramp.com/developer-api/v1/overview/introduction",
+        "status": 200,
+        "final_url": "https://docs.ramp.com/developer-api/v1/overview/introduction",
+        "error": null,
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 16033,
+    "corpus_sha": "c82db5949eb0",
+    "llms_txt": true,
+    "llms_url": "https://docs.ramp.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/ramp"
+  },
+  {
+    "id": 90,
+    "name": "PitchBook",
+    "pages": [
+      {
+        "url": "https://pitchbook.com/data/api",
+        "status": 403,
+        "final_url": "https://pitchbook.com/data/api",
+        "error": "HTTP 403",
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 403,
+    "corpus_chars": 0,
+    "corpus_sha": "e3b0c44298fc",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/pitchbook"
+  },
+  {
+    "id": 91,
+    "name": "NotebookLM",
+    "pages": [
+      {
+        "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+        "status": 200,
+        "final_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.cloud.google.com/docs/access-resources",
+        "status": 200,
+        "final_url": "https://docs.cloud.google.com/docs/access-resources",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.cloud.google.com/sdk/gcloud/reference/auth/login",
+        "status": 200,
+        "final_url": "https://docs.cloud.google.com/sdk/gcloud/reference/auth/login",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 46315,
+    "corpus_sha": "45bc7fabf195",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/notebooklm"
+  },
+  {
+    "id": 92,
+    "name": "Otter AI",
+    "pages": [
+      {
+        "url": "https://help.otter.ai/hc/en-us/articles/35287607466391-Otter-MCP-Server",
+        "status": 404,
+        "final_url": "https://help.otter.ai/hc/en-us/articles/35287607466391-Otter-MCP-Server",
+        "error": "HTTP 404",
+        "kind": "docs"
+      }
+    ],
+    "docs_status": 404,
+    "corpus_chars": 0,
+    "corpus_sha": "e3b0c44298fc",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/otter"
+  },
+  {
+    "id": 93,
+    "name": "Fathom",
+    "pages": [
+      {
+        "url": "https://developers.fathom.ai/",
+        "status": 200,
+        "final_url": "https://developers.fathom.ai/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.fathom.ai/mcp-docs",
+        "status": 200,
+        "final_url": "https://developers.fathom.ai/mcp-docs",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.fathom.ai/quickstart",
+        "status": 200,
+        "final_url": "https://developers.fathom.ai/quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.fathom.ai/oauth",
+        "status": 200,
+        "final_url": "https://developers.fathom.ai/oauth",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 161632,
+    "corpus_sha": "0e84a947352b",
+    "llms_txt": true,
+    "llms_url": "https://developers.fathom.ai/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/fathom"
+  },
+  {
+    "id": 94,
+    "name": "Consensus",
+    "pages": [
+      {
+        "url": "https://consensus.app/home/api/",
+        "status": 200,
+        "final_url": "https://consensus.app/home/api/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://consensus.app/pricing/",
+        "status": 200,
+        "final_url": "https://consensus.app/pricing/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://consensus.app/api-mcp/",
+        "status": 200,
+        "final_url": "https://consensus.app/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://consensus.app/home/mcp/",
+        "status": 200,
+        "final_url": "https://consensus.app/home/mcp/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 37431,
+    "corpus_sha": "c2b5133be75c",
+    "llms_txt": true,
+    "llms_url": "https://consensus.app/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/consensus"
+  },
+  {
+    "id": 95,
+    "name": "Reducto",
+    "pages": [
+      {
+        "url": "https://docs.reducto.ai/overview",
+        "status": 200,
+        "final_url": "https://docs.reducto.ai/overview",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.reducto.ai/quickstart",
+        "status": 200,
+        "final_url": "https://docs.reducto.ai/quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.reducto.ai/studio-quickstart",
+        "status": 200,
+        "final_url": "https://docs.reducto.ai/studio-quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.reducto.ai/mcp-server",
+        "status": 200,
+        "final_url": "https://docs.reducto.ai/mcp-server",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.reducto.ai/reference/rate-limits",
+        "status": 200,
+        "final_url": "https://docs.reducto.ai/reference/rate-limits",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 58064,
+    "corpus_sha": "daf39e87d432",
+    "llms_txt": true,
+    "llms_url": "https://docs.reducto.ai/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/reducto"
+  },
+  {
+    "id": 96,
+    "name": "Devin",
+    "pages": [
+      {
+        "url": "https://docs.devin.ai/api-reference/overview",
+        "status": 200,
+        "final_url": "https://docs.devin.ai/api-reference/overview",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://docs.devin.ai/enterprise/getting-started/get-started",
+        "status": 200,
+        "final_url": "https://docs.devin.ai/enterprise/getting-started/get-started",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.devin.ai/api-reference/getting-started/teams-quickstart",
+        "status": 200,
+        "final_url": "https://docs.devin.ai/api-reference/getting-started/teams-quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart",
+        "status": 200,
+        "final_url": "https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://docs.devin.ai/api-reference/getting-started/migration-guide",
+        "status": 200,
+        "final_url": "https://docs.devin.ai/api-reference/getting-started/migration-guide",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 1948930,
+    "corpus_sha": "1682bc53fbf4",
+    "llms_txt": true,
+    "llms_url": "https://docs.devin.ai/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/devin"
+  },
+  {
+    "id": 97,
+    "name": "higgsfield",
+    "pages": [
+      {
+        "url": "https://higgsfield.ai/cli",
+        "status": 200,
+        "final_url": "https://higgsfield.ai/cli",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://higgsfield.ai/mcp",
+        "status": 200,
+        "final_url": "https://higgsfield.ai/mcp",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://higgsfield.ai/pricing",
+        "status": 200,
+        "final_url": "https://higgsfield.ai/pricing",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://higgsfield.ai/creator-partnership-program",
+        "status": 200,
+        "final_url": "https://higgsfield.ai/creator-partnership-program",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 83029,
+    "corpus_sha": "c89c72d9747f",
+    "llms_txt": true,
+    "llms_url": "https://higgsfield.ai/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/higgsfield"
+  },
+  {
+    "id": 98,
+    "name": "Mermaid CLI",
+    "pages": [
+      {
+        "url": "https://github.com/mermaid-js/mermaid-cli",
+        "status": 200,
+        "final_url": "https://github.com/mermaid-js/mermaid-cli",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://github.com/partners",
+        "status": 200,
+        "final_url": "https://github.com/partners",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://github.com/pricing",
+        "status": 200,
+        "final_url": "https://github.com/pricing",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 63196,
+    "corpus_sha": "21446b42bc21",
+    "llms_txt": true,
+    "llms_url": "https://github.com/llms.txt",
+    "composio_toolkit": false,
+    "composio_url": "https://composio.dev/toolkits/mermaid"
+  },
+  {
+    "id": 99,
+    "name": "YouTube Transcript",
+    "pages": [
+      {
+        "url": "https://transcriptapi.com/docs",
+        "status": 200,
+        "final_url": "https://transcriptapi.com/docs/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://transcriptapi.com/docs/getting-started/",
+        "status": 200,
+        "final_url": "https://transcriptapi.com/docs/getting-started/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://transcriptapi.com/docs/mcp/",
+        "status": 200,
+        "final_url": "https://transcriptapi.com/docs/mcp/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://transcriptapi.com/docs/mcp/chatgpt/",
+        "status": 200,
+        "final_url": "https://transcriptapi.com/docs/mcp/chatgpt/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://transcriptapi.com/docs/mcp/claude/",
+        "status": 200,
+        "final_url": "https://transcriptapi.com/docs/mcp/claude/",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 64382,
+    "corpus_sha": "0d6a2e4f7316",
+    "llms_txt": true,
+    "llms_url": "https://transcriptapi.com/llms.txt",
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/youtube_transcript"
+  },
+  {
+    "id": 100,
+    "name": "Grain",
+    "pages": [
+      {
+        "url": "https://developers.grain.com/",
+        "status": 200,
+        "final_url": "https://developers.grain.com/",
+        "error": null,
+        "kind": "docs"
+      },
+      {
+        "url": "https://developers.grain.com/mcp/",
+        "status": 200,
+        "final_url": "https://developers.grain.com/mcp/",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.grain.com/authentication.html",
+        "status": 200,
+        "final_url": "https://developers.grain.com/authentication.html",
+        "error": null,
+        "kind": "followed"
+      },
+      {
+        "url": "https://developers.grain.com/rate-limits.html",
+        "status": 200,
+        "final_url": "https://developers.grain.com/rate-limits.html",
+        "error": null,
+        "kind": "followed"
+      }
+    ],
+    "docs_status": 200,
+    "corpus_chars": 8651,
+    "corpus_sha": "210b2be65eef",
+    "llms_txt": false,
+    "llms_url": null,
+    "composio_toolkit": true,
+    "composio_url": "https://composio.dev/toolkits/grain"
+  }
+]

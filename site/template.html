@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toolkit Recon: 100 Apps</title>
+<meta name="description" content="Case study: an agent researched 100 apps for agent-toolkit buildability (auth, access gate, API, MCP), verified against primary docs. Machine-readable data in #recon-data and /apps.json.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a research desk's verdict on 100 apps, newspaper-graphics restraint
+   IDEA an inspection ledger: every app gets a stamped verdict, every stamp cites evidence
+   PICTURE the 10x10 matrix itself: one chip per app, category rows, coloured by verdict
+   COLOUR black and white plus one mint field (#b8f5d0) for "build now"; night = black ground, mint ink
+   TYPE Space Grotesk 700 display + Inter text
+   LAYOUT finding + figures in the mint band, matrix full width beneath; phone stacks title, figures, matrix */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0c0c);--ink:light-dark(#0b0c0c,#f3f5f4);--mute:light-dark(#585d5b,#a3aaa6);--rule:light-dark(#dcdfdd,#2a2e2c);--mint:#b8f5d0;--mintink:light-dark(#0b0c0c,#b8f5d0);--field:light-dark(#b8f5d0,#0f2a1d);--grey:light-dark(#e6e8e7,#262a28);--warn:#ff5a3c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,52px);max-width:22ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:14px;max-width:30ch}
+h3{font-size:19px;line-height:1.2;margin-bottom:6px}
+p{margin:0 0 12px;max-width:70ch}
+a{color:inherit;text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.top{background:var(--field)}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:10px max(5vw,16px);display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+.lede{font-size:18px;margin-top:14px;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:0;margin-top:24px;border-top:2px solid var(--ink)}
+.fg{padding:12px 14px 4px 0}
+.fg b{display:block;font:700 clamp(30px,3.4vw,44px)/1 "Space Grotesk",sans-serif;white-space:nowrap}
+.fg span{font-size:14px;color:var(--ink);display:block;margin-top:4px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;margin:18px 0 10px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.mx{display:grid;gap:6px}
+.mrow{display:grid;grid-template-columns:11.5em minmax(0,1fr);gap:10px;align-items:start;border-top:1px solid var(--rule);padding-top:6px}
+.mcat{font-weight:600;font-size:14px;padding-top:6px}
+.mcat small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.chips{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+.chip{position:relative;font:500 13px/1.15 Inter,sans-serif;border:0;border-radius:4px;padding:8px 6px 8px 7px;text-align:left;cursor:pointer;min-height:44px;color:#0b0c0c;overflow:hidden;text-overflow:ellipsis}
+.chip:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+.v-build_now{background:var(--mint)}
+.v-build_caveat{background:repeating-linear-gradient(135deg,var(--mint) 0 6px,light-dark(#e2e5e3,#cfd5d2) 6px 12px)}
+.v-outreach{background:var(--ink);color:var(--bg)}
+.v-wrap_local,.v-unclear{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.chip .dot{position:absolute;right:4px;top:4px;width:7px;height:7px;border-radius:50%;background:var(--warn)}
+.chip .m{position:absolute;right:4px;bottom:3px;font-size:10px;font-weight:700;opacity:.75}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+.pat{border-top:2px solid var(--ink);padding-top:12px}
+.pat p{font-size:16px}
+.bars{display:grid;gap:5px;margin:8px 0 4px}
+.br{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px}
+.br .tr{height:16px;background:var(--grey);border-radius:2px;display:flex;overflow:hidden}
+.br .tr i{display:block;height:100%}
+.br em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.stk{display:flex;height:22px;border-radius:3px;overflow:hidden}
+.stk i{display:block;height:100%}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:13px;padding:3px 8px;border-radius:12px;background:var(--grey)}
+.tag.ok{background:var(--mint);color:#0b0c0c}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 14px}
+select,input[type=search]{font:16px Inter,sans-serif;padding:9px 10px;border:1.5px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);min-height:44px}
+input[type=search]{width:min(260px,100%)}
+label.ck{display:flex;gap:6px;align-items:center;font-size:14px;min-height:44px}
+.btn{font:600 14px Inter,sans-serif;padding:10px 14px;border:1.5px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}
+.btn:hover{background:var(--grey)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;border-bottom:2px solid var(--ink);padding:8px 8px;white-space:nowrap;cursor:pointer}
+td{border-bottom:1px solid var(--rule);padding:8px 8px;vertical-align:top}
+tr.r{cursor:pointer}tr.r:hover td{background:var(--grey)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.vb{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:3px;white-space:nowrap}
+tr.det td{background:light-dark(#f6f7f6,#141716);font-size:14px}
+.det ul{margin:6px 0;padding-left:18px}
+.chg{color:var(--warn);font-weight:700}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:10px;counter-reset:s}
+.st{border-left:2px solid var(--ink);padding:4px 14px 18px;position:relative}
+.st::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.st.h::before{background:var(--warn)}
+.st b{display:block;font-family:"Space Grotesk",sans-serif;font-size:17px}
+.st span{display:block;font-size:14px;color:var(--mute)}
+.st .k{color:var(--ink);font-weight:600}
+.acc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;height:220px;margin:10px 0 6px;border-bottom:2px solid var(--ink)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.col b{font:700 28px/1 "Space Grotesk",sans-serif;margin-bottom:6px}
+.col i{display:block;background:var(--ink);border-radius:2px 2px 0 0}
+.col.m i{background:var(--mint);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.col.f i{background:repeating-linear-gradient(135deg,var(--mint) 0 6px,transparent 6px 12px);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.accl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:14px}
+.note{font-size:14px;color:var(--mute)}
+code,pre{font:13px/1.5 ui-monospace,Consolas,monospace}
+pre{background:light-dark(#f2f3f2,#151817);padding:14px;border-radius:4px;overflow-x:auto;margin:8px 0}
+code{overflow-wrap:anywhere}
+footer{border-top:2px solid var(--ink)}
+@media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.chips{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:720px){.grid2{grid-template-columns:minmax(0,1fr)}.mrow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.flow{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr.r{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack tr.r td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 4px;text-align:right}.stack tr.r td::before{content:attr(data-l);font-weight:600;text-align:left}.stack tr.det td{display:block}.br{grid-template-columns:7.5em minmax(0,1fr) 2.6em}}
+@media(prefers-reduced-motion:no-preference){.chip{transition:transform .15s}.chip:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sections"><a href="#patterns">Patterns</a><a href="#findings">All 100 apps</a><a href="#agent">The agent</a><a href="#verification">Verification</a><a href="#run">Run it</a></nav>
+
+<header class="band top">
+ <div class="in">
+  <h1 id="headline">Two in three apps can be agent toolkits today. The rest are blocked by contracts, not code.</h1>
+  <p class="lede">An agent researched 100 requested apps for auth, access gate, API surface and MCP, then checked its claims against the live docs. A blind, independently checked sample of 30 apps measured accuracy at each stage. Every verdict below links to its evidence.</p>
+  <div class="figs" id="figs"></div>
+ </div>
+</header>
+
+<section class="band" aria-labelledby="mxh">
+ <div class="in">
+  <h2 id="mxh">The 100 apps at a glance</h2>
+  <div class="legend">
+   <span><i class="v-build_now"></i>Build now (self-serve credentials)</span>
+   <span><i class="v-build_caveat"></i>Build with caveat (paid plan or platform review)</span>
+   <span><i class="v-outreach"></i>Needs outreach (sales, partner or customer gate)</span>
+   <span><i class="v-wrap_local"></i>Wrap locally (CLI, no hosted API)</span>
+   <span><i style="background:var(--warn);border-radius:50%;width:9px;height:9px"></i>Not on composio.dev yet</span>
+   <span><b style="font-size:12px">M</b> official MCP exists</span>
+  </div>
+  <div class="mx" id="mx"></div>
+  <p class="note" style="margin-top:10px">Click any app to open its row with evidence. Buildability score (0–100) = access (40) + auth friction (20) + API breadth (25) + MCP (15).</p>
+ </div>
+</section>
+
+<section class="band" id="patterns" style="border-top:2px solid var(--ink)">
+ <div class="in">
+  <h2>Patterns: what the 100 rows say</h2>
+  <div class="grid3" id="pats"></div>
+ </div>
+</section>
+
+<section class="band" id="findings" style="background:light-dark(#f6f7f6,#101211)">
+ <div class="in">
+  <h2>All 100 apps, with evidence</h2>
+  <div class="ctl">
+   <input type="search" id="q" placeholder="Search app, auth, blocker…" aria-label="Search">
+   <select id="fc" aria-label="Category"></select>
+   <select id="fv" aria-label="Verdict"></select>
+   <label class="ck"><input type="checkbox" id="fn"> Not on Composio yet</label>
+   <label class="ck"><input type="checkbox" id="fx"> Corrected by verification</label>
+   <button class="btn" id="cp" type="button">Copy as JSON</button>
+   <span class="note" id="cnt" aria-live="polite"></span>
+  </div>
+  <div class="scroll"><table class="stack" id="tb"><thead><tr>
+   <th data-k="name">App</th><th data-k="category">Category</th><th data-k="auth">Auth</th><th data-k="access">Access</th><th data-k="api">API</th><th data-k="mcp">MCP</th><th data-k="verdict">Verdict</th><th data-k="score">Score</th><th data-k="composio_toolkit">Composio</th>
+  </tr></thead><tbody></tbody></table></div>
+  <p class="note">Red ✱ = a field changed after verification (expand the row to see from → to and why). Access tiers: free = free account or sandbox · trial = time-limited · paid = paid plan · approval = self-signup but app review or verification · gated = sales, partner or customer only · oss = self-hosted.</p>
+ </div>
+</section>
+
+<section class="band" id="agent">
+ <div class="in">
+  <h2>The agent: a research pipeline with a human at two gates</h2>
+  <p>Stdlib Python, one command per stage, and every stage writes inspectable JSON so a person can step in between any two. The red stations are where a human was needed.</p>
+  <div class="flow" id="flow"></div>
+  <div class="grid2" style="margin-top:18px">
+   <div class="pat"><h3>Where the agent needed a human</h3><ul id="human" style="margin:0;padding-left:18px"></ul></div>
+   <div class="pat"><h3>Ideas beyond the brief</h3><ul style="margin:0;padding-left:18px">
+    <li><b>Composio gap probe:</b> checks each app against composio.dev/toolkits, so the output is a build queue, not just research.</li>
+    <li><b>llms.txt probe:</b> measures whether docs are agent-readable, and uses llms.txt as a fallback corpus when pages are JS-only.</li>
+    <li><b>Verifying the verifier:</b> every v1 flag was triaged; v2 rules encode the false-positive classes found (docs-only MCPs, MCP-transport OAuth, footer "contact sales").</li>
+    <li><b>Verdict is a rule, not an opinion:</b> derived from verified access + API fields, so it can't drift from the facts.</li>
+    <li><b>Agent-consumable output:</b> JSON embedded in this page (#recon-data), apps.json beside it, Copy as JSON above.</li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="verification" style="border-top:2px solid var(--ink)">
+ <div class="in">
+  <h2 id="vh"></h2>
+  <div class="grid2">
+   <div>
+    <div class="acc" id="acc"></div>
+    <div class="accl"><span><b>Pass 1</b><br>LLM knowledge only</span><span><b>Pass 2</b><br>+ automated verifier fixes. Blind to gold, so this is the honest estimate</span><span><b>Final</b><br>+ fixes from the gold check itself (not an estimate)</span></div>
+    <p class="note" style="margin-top:12px" id="accnote"></p>
+   </div>
+   <div>
+    <h3>By field (gold sample, correct / checked)</h3>
+    <div class="scroll"><table id="ft"><thead><tr><th>Field</th><th>Checked</th><th>Pass 1</th><th>Pass 2</th><th>Final</th></tr></thead><tbody></tbody></table></div>
+    <h3 style="margin-top:20px">Verifier precision</h3>
+    <div id="vp"></div>
+   </div>
+  </div>
+  <div class="grid2" style="margin-top:28px">
+   <div class="pat"><h3>Where pass 1 was wrong (gold sample)</h3><div class="scroll"><table id="mt"><thead><tr><th>App</th><th>Field</th><th>Agent said</th><th>Docs say</th></tr></thead><tbody></tbody></table></div></div>
+   <div class="pat"><h3>What defeated us, said plainly</h3><ul id="def" style="margin:0;padding-left:18px">
+    <li><b>PitchBook:</b> 403 to every automated fetch. Verdict "outreach" rests on model knowledge, not verified evidence.</li>
+    <li><b>Otter help center, Xero, QuickBooks, Airtable:</b> bot-blocked or JS-only. Partly recovered through llms.txt and homepages; access tiers for Xero and Otter are unverified.</li>
+    <li><b>"Community MCP" claims (23 apps):</b> never machine-verified, because the crawler only reads vendor docs. Treat them as leads.</li>
+    <li><b>API breadth</b> is a judgement from docs navigation size and is not scored.</li>
+    <li><b>Ambiguity:</b> Aircall's, Gorgias's and Plain's access tier weren't stated in the docs, so they were left unscored rather than guessed.</li>
+    <li><b>Verifier rules v2 were tuned on the same flags they're scored on</b>, so 57% precision is optimistic for a new batch.</li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="run" style="background:var(--field)">
+ <div class="in grid2">
+  <div>
+   <h2>Run it</h2>
+   <p>Python 3.10+ with no dependencies. Crawling 100 apps takes about 2 minutes.</p>
+<pre>git clone &lt;repo&gt; &amp;&amp; cd toolkit-recon
+python agent/research.py crawl     # fetch docs + follow auth/pricing/MCP links, llms.txt, Composio probe
+python agent/research.py signals   # regex evidence with quoted snippets
+python agent/research.py verify    # v1 vs v2 claim checks -> review queue
+# human: triage queue -> data/corrections.json (each fix cites a URL)
+python agent/research.py finalize  # apply fixes, rule-derived verdicts
+python agent/research.py score     # pass1 / pass2 / final vs data/gold_sample.json
+python agent/research.py build     # this page</pre>
+  </div>
+  <div>
+   <h2>For agents</h2>
+   <p>The full dataset is embedded in this page as <code>&lt;script type="application/json" id="recon-data"&gt;</code> and published beside it as <code>apps.json</code>: one record per app with auth, access, API, MCP, verdict, blocker, evidence URLs and the change log.</p>
+   <p class="note">Research run 27 Nov 2026. Docs change, so the crawl cache is hashed per app and a re-run shows exactly what moved.</p>
+  </div>
+ </div>
+</section>
+<footer class="band"><div class="in note">Built with Claude Code as the research agent plus three independent fetch agents for the gold check. Sources: each app's public developer docs, linked per row.</div></footer>
+
+<script type="application/json" id="recon-data">/*__DATA__*/null</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('recon-data').textContent);
+const A=D.apps;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const VL={build_now:'Build now',build_caveat:'Caveat',outreach:'Outreach',wrap_local:'Wrap local',unclear:'Unclear'};
+const VC={build_now:'var(--mint)',build_caveat:'repeating-linear-gradient(135deg,var(--mint) 0 5px,#cfd5d2 5px 10px)',outreach:'var(--ink)',wrap_local:'var(--mute)',unclear:'var(--mute)'};
+const by=(f,l=A)=>l.reduce((m,a)=>(m[f(a)]=(m[f(a)]||0)+1,m),{});
+const cats=[...new Set(A.map(a=>a.category))];
+const short=n=>n.replace(/ \(.*\)/,'').replace('Salesforce Commerce Cloud','SF Commerce').replace('Amazon Selling Partner','Amazon SP-API').replace('YouTube Transcript','YT Transcript').replace('WhatsApp Business','WhatsApp');
+const vc=by(a=>a.verdict);
+const notOn=A.filter(a=>!a.composio_toolkit);
+const acc=D.accuracy;
+
+document.getElementById('figs').innerHTML=[
+ [vc.build_now,'build now, self-serve'],[vc.build_caveat,'build with a caveat'],[vc.outreach,'need partner or sales outreach'],
+ [A.filter(a=>a.mcp==='official').length,'already ship an official MCP'],[acc.pass1_acc+'→'+acc.pass2_acc+'%','blind-sample accuracy, pass 1 → 2']
+].map(([b,s])=>`<div class="fg"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+document.getElementById('mx').innerHTML=cats.map(c=>{
+ const l=A.filter(a=>a.category===c);const n=l.filter(a=>a.verdict==='build_now').length;
+ return `<div class="mrow"><div class="mcat">${esc(c)}<small>${n}/10 build now</small></div><div class="chips">${l.map(a=>`<button class="chip v-${esc(a.verdict)}" data-id="${a.id}" title="${esc(a.name)}: ${esc(VL[a.verdict])}, score ${a.score}">${esc(short(a.name))}${a.composio_toolkit?'':'<span class="dot"></span>'}${a.mcp==='official'?'<span class="m">M</span>':''}</button>`).join('')}</div></div>`}).join('');
+
+/* ---- patterns, all numbers derived from data ---- */
+const has=(a,k)=>a.auth.includes(k);
+const stat=a=>['API key','Token','Basic'].some(k=>has(a,k));
+const oauth=A.filter(a=>has(a,'OAuth2')).length, st=A.filter(stat).length, both=A.filter(a=>has(a,'OAuth2')&&stat(a)).length, oOnly=A.filter(a=>has(a,'OAuth2')&&!stat(a)).length;
+const blocked=A.filter(a=>a.verdict==='build_caveat'||a.verdict==='outreach');
+const bAcc=by(a=>a.access,blocked);
+const wins=A.filter(a=>!a.composio_toolkit&&a.verdict==='build_now').sort((a,b)=>b.score-a.score);
+const mcpFix=A.filter(a=>a.changes.some(c=>c.field==='mcp'&&c.to==='official')).length;
+const bar=(rows,max)=>`<div class="bars">${rows.map(([l,v,c])=>`<div class="br"><span>${esc(l)}</span><span class="tr"><i style="width:${(100*v/max).toFixed(1)}%;background:${c||'var(--ink)'}"></i></span><em>${v}</em></div>`).join('')}</div>`;
+const catRows=cats.map(c=>{const l=A.filter(a=>a.category===c);return [c.replace(' & Sales','').replace(' & Helpdesk','').replace(', SEO & Scraping','/SEO').replace(' & Infra','/Infra').replace(' & PM','').replace(' & Fintech','').replace('Marketing & Ads','Marketing/Ads'),l]}).sort((x,y)=>y[1].filter(a=>a.verdict==='build_now').length-x[1].filter(a=>a.verdict==='build_now').length);
+const stk=l=>`<span class="stk">${['build_now','build_caveat','outreach','wrap_local','unclear'].map(v=>{const n=l.filter(a=>a.verdict===v).length;return n?`<i title="${VL[v]}: ${n}" style="width:${n*10}%;background:${VC[v]}"></i>`:''}).join('')}</span>`;
+const P=[
+ ['The blocker is commercial, not technical',`Only ${A.filter(a=>['CLI','Webhook','MCP-only','unknown'].includes(a.api)).length} of 100 apps lack a usable hosted API. The ${blocked.length} blocked apps are held back by who may get credentials:`+bar([['Sales / partner / customer',bAcc.gated||0],['Paid plan',bAcc.paid||0],['Platform app review',bAcc.approval||0]],blocked.length)+`<p>Platform review (Google Ads, Meta Ads, Threads, Pinterest, Amazon SP-API, WhatsApp) is a solvable, one-time process for a company like Composio. Sales gates are not.</p>`],
+ ['Ship static keys first, OAuth second',bar([['Static key/token',st],['OAuth2',oauth],['Both offered',both],['OAuth2 only',oOnly]],100)+`<p>${st} apps accept a key or token, and ${both} of those also offer OAuth. A key-first toolkit unblocks a pilot the same day, then OAuth adds multi-tenant installs. Only ${oOnly} apps force the OAuth app-registration path.</p>`],
+ ['Category predicts the verdict',`<div class="bars">${catRows.map(([n,l])=>`<div class="br"><span>${esc(n)}</span>${stk(l)}<em>${l.filter(a=>a.verdict==='build_now').length}/10</em></div>`).join('')}</div><p>Dev tools and productivity apps are fully self-serve. Ads and social are gated by platform review, and finance and AI-native apps by sales contracts.</p>`],
+ ['MCP is now table stakes, and moves faster than model knowledge',`<p><b>${A.filter(a=>a.mcp==='official').length}</b> of 100 vendors ship an official MCP server. The LLM first pass missed <b>${mcpFix}</b> of them, the largest single error class, because the MCPs launched after its training data. Composio's edge here is managed auth, coverage and reliability, not being first to MCP. Freshness checks must run on every refresh.</p>`],
+ ['Docs are already written for agents',`<p><b>${A.filter(a=>a.llms_txt).length}</b> of 100 docs hosts publish an <code>llms.txt</code>. It rescued JS-only portals (GoHighLevel's Stoplight docs, QuickBooks) where plain fetches returned nothing, so research like this is now mostly automatable.</p>`],
+ ['Easy wins not yet on composio.dev',`<p>${notOn.length} apps returned no Composio toolkit page. These ${wins.length} are self-serve with a documented API, ranked by score:</p><div class="tags">${wins.map(a=>`<span class="tag ok">${esc(short(a.name))} · ${a.score}</span>`).join('')}</div><p class="note" style="margin-top:8px">Outreach queue: ${A.filter(a=>a.verdict==='outreach').map(a=>esc(short(a.name))).join(', ')}.</p>`]
+];
+document.getElementById('pats').innerHTML=P.map(([h,b])=>`<div class="pat"><h3>${esc(h)}</h3>${b}</div>`).join('');
+
+/* ---- table ---- */
+const tb=document.querySelector('#tb tbody'),q=document.getElementById('q'),fc=document.getElementById('fc'),fv=document.getElementById('fv'),fn=document.getElementById('fn'),fx=document.getElementById('fx');
+fc.innerHTML='<option value="">All categories</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join('');
+fv.innerHTML='<option value="">All verdicts</option>'+Object.entries(VL).filter(([k])=>vc[k]).map(([k,v])=>`<option value="${k}">${v} (${vc[k]})</option>`).join('');
+let sortK='id',sortD=1,open=new Set();
+const chg=(a,f)=>a.changes.some(c=>c.field===f)?'<span class="chg" title="changed by verification"> ✱</span>':'';
+const vb=v=>`<span class="vb" style="background:${VC[v]};color:${v==='outreach'?'var(--bg)':v==='wrap_local'||v==='unclear'?'var(--bg)':'#0b0c0c'}">${VL[v]}</span>`;
+const fmt=v=>Array.isArray(v)?v.join(', '):String(v);
+function render(){
+ const s=q.value.trim().toLowerCase();
+ let l=A.filter(a=>(!fc.value||a.category===fc.value)&&(!fv.value||a.verdict===fv.value)&&(!fn.checked||!a.composio_toolkit)&&(!fx.checked||a.changes.length)&&(!s||JSON.stringify([a.name,a.auth,a.access,a.api,a.blocker,a.one_liner,a.category]).toLowerCase().includes(s)));
+ l.sort((x,y)=>{const a=fmt(x[sortK]),b=fmt(y[sortK]);return (typeof x[sortK]==='number'?x[sortK]-y[sortK]:a.localeCompare(b))*sortD});
+ document.getElementById('cnt').textContent=`${l.length} of 100 shown`;
+ tb.innerHTML=l.map(a=>`<tr class="r" data-id="${a.id}" tabindex="0" aria-expanded="${open.has(a.id)}"><td><b>${esc(a.name)}</b>${a.gold?' <span class="note" title="in the hand-checked gold sample">◆</span>':''}</td><td>${esc(a.category)}</td><td>${esc(a.auth.join(', '))}${chg(a,'auth')}</td><td>${esc(a.access)}${chg(a,'access')}</td><td>${esc(a.api)}${chg(a,'api')}</td><td>${esc(a.mcp)}${chg(a,'mcp')}</td><td>${vb(a.verdict)}</td><td class="n">${a.score}</td><td>${a.composio_toolkit?'yes':'<b style="color:var(--warn)">no</b>'}</td></tr>`+(open.has(a.id)?`<tr class="det"><td colspan="9"><b>${esc(a.one_liner)}</b><br>Access: ${esc(a.access_note)}${a.blocker?`<br>Main blocker: <b>${esc(a.blocker)}</b>`:''}<br>Breadth: ${esc(a.breadth)} · llms.txt: ${a.llms_txt?'yes':'no'}${a.gold?' · in gold sample':''}${a.changes.length?`<ul>${a.changes.map(c=>`<li><b>${esc(c.field)}</b>: ${esc(fmt(c.from))} → ${esc(fmt(c.to))} <span class="note">(${esc(c.source)}: ${esc(c.reason)})</span></li>`).join('')}</ul>`:''}<div>Evidence: ${a.evidence.map(u=>`<a href="${esc(u)}" rel="noopener">${esc(u.replace(/^https?:\/\//,'').slice(0,70))}</a>`).join(' · ')}</div></td></tr>`:'')).join('');
+}
+[q,fc,fv,fn,fx].forEach(e=>e.addEventListener('input',render));
+document.querySelectorAll('#tb th').forEach(th=>th.addEventListener('click',()=>{const k=th.dataset.k;sortD=sortK===k?-sortD:1;sortK=k;render()}));
+const tog=id=>{open.has(id)?open.delete(id):open.add(id);render()};
+tb.addEventListener('click',e=>{const r=e.target.closest('tr.r');if(r&&!e.target.closest('a'))tog(+r.dataset.id)});
+tb.addEventListener('keydown',e=>{const r=e.target.closest('tr.r');if(r&&(e.key==='Enter'||e.key===' ')){e.preventDefault();tog(+r.dataset.id)}});
+document.getElementById('mx').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const a=A.find(x=>x.id===+c.dataset.id);q.value=a.name;fc.value='';fv.value='';fn.checked=fx.checked=false;open.add(a.id);render();document.getElementById('findings').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+document.getElementById('cp').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(JSON.stringify(A,null,1));e.target.textContent='Copied'}catch{e.target.textContent='Copy blocked: use apps.json'}});
+render();
+
+/* ---- agent flow ---- */
+const C=D.crawl,V=D.verifier;
+const steps=[
+ ['1 · Draft','LLM knowledge pass: 100 rows, 12 fields, no browsing',''],
+ ['2 · Crawl',`${C.docs_ok}/100 docs pages fetched, ${C.pages} pages incl. followed auth/pricing/MCP links, ${(C.chars/1e6).toFixed(1)}M chars, llms.txt + Composio probes`,''],
+ ['3 · Signals','17 regex detectors (auth, gates, GraphQL, MCP) with quoted snippets',''],
+ ['4 · Verify',`Claim vs evidence. v1 flagged ${V.v1.queue} apps; v2 rules cut noise to ${V.v2.queue}`,''],
+ ['5 · Human triage',`Read snippets, accept/reject each contradiction, write ${D.corrections.verifier||0} cited fixes`,'h'],
+ ['6 · Gold check',`30-app stratified sample checked from primary docs by 3 fetch agents blind to the draft; human adjudicated → ${D.corrections.gold||0} more fixes`,'h'],
+ ['7 · Finalize','Apply fixes, derive verdict by rule, score 0–100',''],
+ ['8 · Score + build','Pass 1 / 2 / final accuracy, then this page',''],
+];
+document.getElementById('flow').innerHTML=steps.map(([b,s,h])=>`<div class="st ${h}"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+document.getElementById('human').innerHTML=[
+ `Triage: ${V.v1.contradicted_false} of ${V.v1.contradicted_true+V.v1.contradicted_false} v1 contradictions were false alarms (footer "contact sales", docs-search MCPs, OAuth that only guards the MCP endpoint, bank-side OAuth at Plaid).`,
+ `${C.thin} apps had JS-only or blocked docs (Airtable, Xero, PitchBook, Otter, Binance…): repaired URLs or used llms.txt / GitHub mirrors.`,
+ 'Taxonomy calls: is Amazon SP-API "approval" or "gated"? Is Vonage free credit a "trial"? Rules were written down, then applied evenly.',
+ 'Composio slug misses (gohighlevel → highlevel, notebooklm → notebook_lm), found by re-probing every "not on Composio" app.',
+ 'Final adjudication when fetch agents and crawler disagreed or a page was unreadable; such fields were left unscored, not guessed.'
+].map(x=>`<li>${esc(x)}</li>`).join('');
+
+/* ---- verification ---- */
+document.getElementById('vh').textContent=`Verified on a blind sample: accuracy rose from ${acc.pass1_acc}% to ${acc.pass2_acc}% before any gold fixes`;
+const cols=[['',acc.pass1_acc],['m',acc.pass2_acc],['f',acc.final_acc]];
+const lo=70;
+document.getElementById('acc').innerHTML=cols.map(([c,v])=>`<div class="col ${c}"><b>${v}%</b><i style="height:${((v-lo)/(100-lo)*78).toFixed(1)}%"></i></div>`).join('');
+document.getElementById('accnote').textContent=`${acc.n_field_checks} field checks on ${acc.n_apps_scored} of ${acc.n_apps_sampled} sampled apps (3 per category, seeded random). Axis starts at ${lo}%. Gold fixes were applied only after pass 2 was scored, so pass 2 is the expected accuracy for the ${100-acc.n_apps_sampled} apps outside the sample: roughly 1 field in 9 may still be wrong.`;
+document.querySelector('#ft tbody').innerHTML=Object.entries(acc.fields).map(([f,r])=>`<tr><td>${esc(f)}</td><td class="n">${r.n}</td><td class="n">${r.pass1}</td><td class="n">${r.pass2}</td><td class="n">${r.final}</td></tr>`).join('');
+document.getElementById('vp').innerHTML=bar([['v1 keyword rules',V.v1.precision,'var(--mute)'],['v2 context rules',V.v2.precision,'var(--ink)']],100)+`<p class="note">Share of "contradicted" flags that led to a real fix (${V.v1.contradicted_true} true in both; false alarms ${V.v1.contradicted_false} → ${V.v2.contradicted_false}). v2 kept every true catch.</p>`;
+document.querySelector('#mt tbody').innerHTML=D.misses_pass1.map(m=>`<tr><td>${esc(m.name)}</td><td>${esc(m.field)}</td><td>${esc(fmt(m.said))}</td><td><b>${esc(fmt(m.truth))}</b></td></tr>`).join('');
+}
+</script>
+</body>
+</html>

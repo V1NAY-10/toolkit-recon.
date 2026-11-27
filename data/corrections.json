@@ -1,0 +1,442 @@
+[
+ {
+  "id": 10,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Docs nav lists 'MCP Getting Started / Custom MCP Servers'",
+  "evidence": "https://api.docs.dealcloud.com/mcp/getting-started"
+ },
+ {
+  "id": 15,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Docs nav lists 'Pylon MCP'",
+  "evidence": "https://docs.usepylon.com/"
+ },
+ {
+  "id": 16,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Pricing tier includes 'MCP server: connect your own AI tools'",
+  "evidence": "https://www.liveagent.com/features/mcp-server/"
+ },
+ {
+  "id": 16,
+  "field": "docs_url",
+  "to": "https://www.liveagent.com/features/mcp-server/",
+  "source": "verifier",
+  "reason": "Original docs URL returned 404",
+  "evidence": "https://www.liveagent.com/features/mcp-server/"
+ },
+ {
+  "id": 25,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "llms.txt: 'Pumble has an MCP server at https://mcp.pumble.com/mcp'",
+  "evidence": "https://pumble.com/llms.txt"
+ },
+ {
+  "id": 37,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Docs guide 'MCP Server'",
+  "evidence": "https://developer.systeme.io/docs/mcp-server"
+ },
+ {
+  "id": 46,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Developer platform nav: 'MCP > Connect a Client / Tools'",
+  "evidence": "https://developers.squarespace.com/"
+ },
+ {
+  "id": 50,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Site: 'MCP beta, Run Commas from your AI assistant'",
+  "evidence": "https://docs.fanbasis.com/"
+ },
+ {
+  "id": 50,
+  "field": "api",
+  "to": "REST",
+  "source": "verifier",
+  "reason": "'Enterprise & APIs: embedded checkouts, multi-rail payouts, APIs and SDKs'",
+  "evidence": "https://docs.fanbasis.com/"
+ },
+ {
+  "id": 50,
+  "field": "blocker",
+  "to": "Rebranded to Commas; APIs sold under 'Enterprise & APIs' (no public reference found); MCP in beta",
+  "source": "verifier",
+  "reason": "FanBasis is now Commas",
+  "evidence": "https://docs.fanbasis.com/"
+ },
+ {
+  "id": 54,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Docs: 'MCP Server: Connect AI clients to MrScraper'",
+  "evidence": "https://docs.mrscraper.com/"
+ },
+ {
+  "id": 60,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Clay University: 'Clay MCP for Reps / Clay MCP for Ops'",
+  "evidence": "https://www.clay.com/university"
+ },
+ {
+  "id": 85,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "'Real-time FX auditing API and MCP server for AI agents'",
+  "evidence": "https://ipayx.ai/docs"
+ },
+ {
+  "id": 85,
+  "field": "one_liner",
+  "to": "FX-markup audit API for CFOs/fintechs (detects hidden FX spreads).",
+  "source": "verifier",
+  "reason": "Docs describe 'FX forensic audit layer', not a payments processor",
+  "evidence": "https://ipayx.ai/docs"
+ },
+ {
+  "id": 85,
+  "field": "access",
+  "to": "free",
+  "source": "verifier",
+  "reason": "Docs + demo public, self-serve signup",
+  "evidence": "https://ipayx.ai/docs"
+ },
+ {
+  "id": 88,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Developer portal nav: 'Brex MCP'",
+  "evidence": "https://developer.brex.com/"
+ },
+ {
+  "id": 95,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Docs: 'Reducto MCP server'",
+  "evidence": "https://docs.reducto.ai/overview"
+ },
+ {
+  "id": 97,
+  "field": "mcp",
+  "to": "official",
+  "source": "verifier",
+  "reason": "Product nav: 'MCP', 'Higgsfield CLI for any AI'",
+  "evidence": "https://higgsfield.ai/cli"
+ },
+ {
+  "id": 5,
+  "field": "auth",
+  "to": [
+   "API key",
+   "OAuth2"
+  ],
+  "source": "verifier",
+  "reason": "Developer docs section 'OAuth' for apps",
+  "evidence": "https://twenty.com/developers"
+ },
+ {
+  "id": 9,
+  "field": "auth",
+  "to": [
+   "API key",
+   "OAuth2"
+  ],
+  "source": "verifier",
+  "reason": "Docs: 'Authentication > OAuth2.0 Overview'",
+  "evidence": "https://developer.copper.com/"
+ },
+ {
+  "id": 9,
+  "field": "blocker",
+  "to": "",
+  "source": "verifier",
+  "reason": "OAuth2.0 now publicly documented",
+  "evidence": "https://developer.copper.com/"
+ },
+ {
+  "id": 13,
+  "field": "auth",
+  "to": [
+   "API key",
+   "Basic",
+   "OAuth2"
+  ],
+  "source": "verifier",
+  "reason": "Endpoints list 'OAuth 2.0 Scope freshdesk.tickets.create'",
+  "evidence": "https://developers.freshdesk.com/api/"
+ },
+ {
+  "id": 17,
+  "field": "auth",
+  "to": [
+   "API key",
+   "OAuth2"
+  ],
+  "source": "verifier",
+  "reason": "GraphQL docs: 'Authentication / OAuth'",
+  "evidence": "https://www.plain.com/docs/graphql/authentication"
+ },
+ {
+  "id": 22,
+  "field": "auth",
+  "to": [
+   "API key",
+   "Basic",
+   "OAuth2"
+  ],
+  "source": "verifier",
+  "reason": "'Authenticate with OAuth 2.0, Basic, or Digest'",
+  "evidence": "https://www.twilio.com/docs/usage/api"
+ },
+ {
+  "id": 64,
+  "field": "auth",
+  "to": [
+   "Token",
+   "API key",
+   "OAuth2"
+  ],
+  "source": "verifier",
+  "reason": "API ref: 'OAuth Clients: Create OAuth Client'",
+  "evidence": "https://developers.cloudflare.com/api/"
+ },
+ {
+  "id": 64,
+  "field": "api",
+  "to": "REST+GraphQL",
+  "source": "verifier",
+  "reason": "GraphQL Analytics API referenced 15x",
+  "evidence": "https://developers.cloudflare.com/analytics/graphql-api/"
+ },
+ {
+  "id": 69,
+  "field": "auth",
+  "to": [
+   "API key",
+   "OAuth2"
+  ],
+  "source": "verifier",
+  "reason": "API nav: 'Authorization Scopes for OAuth Clients'",
+  "evidence": "https://docs.datadoghq.com/api/latest/"
+ },
+ {
+  "id": 42,
+  "field": "auth",
+  "to": [
+   "API key",
+   "Basic",
+   "OAuth1"
+  ],
+  "source": "verifier",
+  "reason": "'Over HTTP you must use OAuth 1.0a one-legged authentication'",
+  "evidence": "https://woocommerce.github.io/woocommerce-rest-api-docs/"
+ },
+ {
+  "id": 49,
+  "field": "api",
+  "to": "REST+GraphQL",
+  "source": "verifier",
+  "reason": "Data Kiosk: 'Request and filter data with a GraphQL query'",
+  "evidence": "https://developer-docs.amazon.com/sp-api/"
+ },
+ {
+  "id": 86,
+  "field": "api",
+  "to": "REST+GraphQL",
+  "source": "verifier",
+  "reason": "'uses both the REST framework ... and GraphQL'",
+  "evidence": "https://developer.intuit.com/"
+ },
+ {
+  "id": 34,
+  "field": "docs_url",
+  "to": "https://marketplace.gohighlevel.com/docs/llms.txt",
+  "source": "verifier",
+  "reason": "Stoplight page is JS-only; llms.txt has full text",
+  "evidence": "https://marketplace.gohighlevel.com/docs/llms.txt"
+ },
+ {
+  "id": 83,
+  "field": "docs_url",
+  "to": "https://github.com/binance/binance-spot-api-docs",
+  "source": "verifier",
+  "reason": "developers.binance.com timed out / bot-blocked; official GitHub mirror readable",
+  "evidence": "https://github.com/binance/binance-spot-api-docs"
+ },
+ {
+  "id": 92,
+  "field": "docs_url",
+  "to": "https://otter.ai/",
+  "source": "verifier",
+  "reason": "Help article 404/403 to bots",
+  "evidence": "https://otter.ai/"
+ },
+ {
+  "id": 10,
+  "field": "auth",
+  "to": [
+   "OAuth2",
+   "API key"
+  ],
+  "source": "gold",
+  "reason": "Per-user API key + OAuth2 client-credentials bearer token",
+  "evidence": "https://api.docs.dealcloud.com/docs/apikeys"
+ },
+ {
+  "id": 10,
+  "field": "blocker",
+  "to": "Customer tenant; admin must enable API; MCP needs 'DealCloud with Celeste' licence",
+  "source": "gold",
+  "reason": "'contact your organization's admin or DealCloud CSM'",
+  "evidence": "https://api.docs.dealcloud.com/docs/apikeys"
+ },
+ {
+  "id": 14,
+  "field": "mcp",
+  "to": "official",
+  "source": "gold",
+  "reason": "'Front's MCP server (mcp.frontapp.com/mcp) lets AI agents act on Front conversation data'",
+  "evidence": "https://dev.frontapp.com/docs/mcp-server"
+ },
+ {
+  "id": 30,
+  "field": "auth",
+  "to": [
+   "API key",
+   "Basic",
+   "JWT"
+  ],
+  "source": "gold",
+  "reason": "'Authorization: Basic base64(API_KEY:API_SECRET)' + JWT for apps",
+  "evidence": "https://developer.vonage.com/en/getting-started/concepts/authentication"
+ },
+ {
+  "id": 30,
+  "field": "access",
+  "to": "free",
+  "source": "gold",
+  "reason": "'When you create a Vonage account, an API key and secret will be created for you.'",
+  "evidence": "https://developer.vonage.com/en/getting-started/concepts/authentication"
+ },
+ {
+  "id": 28,
+  "field": "auth",
+  "to": [
+   "Token"
+  ],
+  "source": "gold",
+  "reason": "System-user/user access tokens sent as Bearer",
+  "evidence": "https://developers.facebook.com/documentation/business-messaging/whatsapp/access-tokens"
+ },
+ {
+  "id": 40,
+  "field": "access",
+  "to": "paid",
+  "source": "gold",
+  "reason": "'Twilio SendGrid offers three paid plans' (free plan retired)",
+  "evidence": "https://www.twilio.com/docs/sendgrid/onboarding/email-api/build-and-test-your-application"
+ },
+ {
+  "id": 40,
+  "field": "blocker",
+  "to": "Paid plan + sender domain authentication",
+  "source": "gold",
+  "reason": "Onboarding guide",
+  "evidence": "https://www.twilio.com/docs/sendgrid/onboarding/email-api/build-and-test-your-application"
+ },
+ {
+  "id": 34,
+  "field": "access",
+  "to": "free",
+  "source": "gold",
+  "reason": "'Click Sign Up to create a developer account.'",
+  "evidence": "https://marketplace.gohighlevel.com/docs/oauth/CreateDeveloperAccount.md"
+ },
+ {
+  "id": 41,
+  "field": "mcp",
+  "to": "none",
+  "source": "gold",
+  "reason": "'Coming soon: Shopify MCP isn't publicly available yet' (Dev MCP is docs-only)",
+  "evidence": "https://shopify.dev/docs/api/shopify-mcp"
+ },
+ {
+  "id": 49,
+  "field": "access",
+  "to": "approval",
+  "source": "gold",
+  "reason": "Self-registration: Solution Provider Portal account -> developer profile (reviewed) -> sandbox app",
+  "evidence": "https://developer-docs.amazon.com/sp-api/"
+ },
+ {
+  "id": 49,
+  "field": "blocker",
+  "to": "Developer-profile review; restricted roles (PII) need extra approval",
+  "source": "gold",
+  "reason": "Registration steps",
+  "evidence": "https://developer-docs.amazon.com/sp-api/"
+ },
+ {
+  "id": 92,
+  "field": "api",
+  "to": "MCP-only",
+  "source": "gold",
+  "reason": "No public developer API on site; 'access your meeting knowledge through Otter's MCP Server'",
+  "evidence": "https://otter.ai/"
+ },
+ {
+  "id": 92,
+  "field": "blocker",
+  "to": "No public REST API; MCP is the only agent surface",
+  "source": "gold",
+  "reason": "Homepage",
+  "evidence": "https://otter.ai/"
+ },
+ {
+  "id": 96,
+  "field": "auth",
+  "to": [
+   "API key",
+   "Token"
+  ],
+  "source": "gold",
+  "reason": "Service-user keys ('cog_') and Personal Access Tokens",
+  "evidence": "https://docs.devin.ai/api-reference/authentication"
+ },
+ {
+  "id": 34,
+  "field": "slug",
+  "to": "highlevel",
+  "source": "verifier",
+  "reason": "Composio probe 404 on guessed slug 'gohighlevel'; 'highlevel' exists",
+  "evidence": "https://composio.dev/toolkits/highlevel"
+ },
+ {
+  "id": 91,
+  "field": "slug",
+  "to": "notebook_lm",
+  "source": "verifier",
+  "reason": "Composio probe 404 on 'notebooklm'; 'notebook_lm' exists",
+  "evidence": "https://composio.dev/toolkits/notebook_lm"
+ }
+]
